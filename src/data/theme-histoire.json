@@ -1,0 +1,583 @@
+[
+  {
+    "id": "NAT132",
+    "q": "Parmi ces textes, lequel a été adopté sous Napoléon Ier ?",
+    "choices": ["Le Code civil", "La Déclaration des droits de l'homme et du citoyen", "La loi de séparation des Églises et de l'État", "La Constitution de 1958"],
+    "answer": 0,
+    "explanation": "Le Code civil, dit Code Napoléon, est promulgué en 1804. Il unifie le droit privé (famille, propriété, contrats, successions) et reste en vigueur aujourd'hui."
+  },
+  {
+    "id": "NAT133",
+    "q": "Qui a été président de la Ve République ?",
+    "choices": ["Charles de Gaulle", "Napoléon III", "Louis XVI", "Jules Ferry"],
+    "answer": 0,
+    "explanation": "Charles de Gaulle fonde la Ve République en 1958 et en devient le premier président. Napoléon III fut empereur, Louis XVI roi, Jules Ferry ministre."
+  },
+  {
+    "id": "NAT134",
+    "q": "Que signifie la date du 14 juillet pour les Français ?",
+    "choices": ["C'est la fête nationale, qui commémore la prise de la Bastille et la Fête de la Fédération", "C'est la fin de la Seconde Guerre mondiale", "C'est la fête du Travail", "C'est le jour de la laïcité"],
+    "answer": 0,
+    "explanation": "Fête nationale depuis 1880, marquée par le défilé militaire, les bals et les feux d'artifice dans toute la France."
+  },
+  {
+    "id": "NAT135",
+    "q": "Quel est l'objectif des lois scolaires de la IIIe République ?",
+    "choices": ["Rendre l'école gratuite, laïque et obligatoire pour former des citoyens instruits et égaux", "Réserver l'école aux garçons", "Confier l'école aux Églises", "Rendre l'école payante"],
+    "answer": 0,
+    "explanation": "Les lois Ferry de 1881 (gratuité) et 1882 (obligation et laïcité) fondent l'école républicaine, instrument d'égalité et d'unité nationale."
+  },
+  {
+    "id": "NAT136",
+    "q": "Pourquoi l'année 1958 est-elle importante pour la France ?",
+    "choices": ["C'est la naissance de la Ve République, avec une nouvelle Constitution", "C'est la fin de la Seconde Guerre mondiale", "C'est l'abolition de la peine de mort", "C'est l'entrée dans l'euro"],
+    "answer": 0,
+    "explanation": "La Constitution du 4 octobre 1958, adoptée par référendum, renforce le pouvoir exécutif. Charles de Gaulle en est le premier président."
+  },
+  {
+    "id": "NAT137",
+    "q": "Simone Veil est une figure importante de l'histoire française. Elle a notamment :",
+    "choices": ["fait adopter en 1975 la loi légalisant l'interruption volontaire de grossesse", "aboli la peine de mort", "fondé la Ve République", "rendu l'école obligatoire"],
+    "answer": 0,
+    "explanation": "Rescapée de la Shoah, ministre de la Santé, Simone Veil fut aussi la première présidente du Parlement européen élu. Elle repose au Panthéon depuis 2018."
+  },
+  {
+    "id": "NAT138",
+    "q": "Lequel de ces pays est un pays fondateur de l'Union européenne ?",
+    "choices": ["L'Allemagne", "L'Espagne", "La Suède", "La Pologne"],
+    "answer": 0,
+    "explanation": "Les six pays fondateurs sont la France, l'Allemagne, l'Italie, la Belgique, les Pays-Bas et le Luxembourg. L'Espagne a adhéré en 1986, la Suède en 1995, la Pologne en 2004."
+  },
+  {
+    "id": "NAT139",
+    "q": "Dans quelle région est située une partie des plages du débarquement ayant permis d'engager la libération de la France ?",
+    "choices": ["En Normandie", "En Bretagne", "En Provence-Alpes-Côte d'Azur", "Dans les Hauts-de-France"],
+    "answer": 0,
+    "explanation": "Le débarquement du 6 juin 1944 a eu lieu sur les plages du Calvados et de la Manche (Omaha Beach, Utah Beach, Sword, Juno, Gold). Un second débarquement a eu lieu en Provence le 15 août 1944."
+  },
+  {
+    "id": "NAT140",
+    "q": "Dans quelle ville les rois de France étaient-ils couronnés ?",
+    "choices": ["À Reims", "À Paris", "À Versailles", "À Orléans"],
+    "answer": 0,
+    "explanation": "Le sacre avait lieu dans la cathédrale de Reims, depuis le baptême de Clovis. C'est là que Jeanne d'Arc fit sacrer Charles VII en 1429."
+  },
+  {
+    "id": "NAT141",
+    "q": "Qui a rendu l'école gratuite, laïque et obligatoire ?",
+    "choices": ["Jules Ferry", "Napoléon Ier", "Victor Hugo", "Charles de Gaulle"],
+    "answer": 0,
+    "explanation": "Ministre de l'Instruction publique, Jules Ferry fait voter les lois de 1881 et 1882. L'instruction devient obligatoire de 6 à 13 ans, puis progressivement étendue."
+  },
+  {
+    "id": "NAT142",
+    "q": "Quel roi de France a été guillotiné pendant la Révolution française ?",
+    "choices": ["Louis XVI", "Louis XIV", "Henri IV", "Charles X"],
+    "answer": 0,
+    "explanation": "Louis XVI est jugé par la Convention et exécuté le 21 janvier 1793, place de la Révolution (aujourd'hui place de la Concorde). Marie-Antoinette le sera en octobre 1793."
+  },
+  {
+    "id": "NAT143",
+    "q": "En quelle année a débuté la Révolution française ?",
+    "choices": ["En 1789", "En 1792", "En 1804", "En 1848"],
+    "answer": 0,
+    "explanation": "1789 : réunion des États généraux, serment du Jeu de paume, prise de la Bastille le 14 juillet, Déclaration des droits de l'homme et du citoyen le 26 août."
+  },
+  {
+    "id": "NAT144",
+    "q": "En quelle année Napoléon Ier est-il devenu empereur ?",
+    "choices": ["En 1804", "En 1789", "En 1815", "En 1799"],
+    "answer": 0,
+    "explanation": "Sacré empereur des Français le 2 décembre 1804 à Notre-Dame de Paris. Son règne s'achève en 1815 après la défaite de Waterloo."
+  },
+  {
+    "id": "NAT145",
+    "q": "Lequel de ces personnages a un lien avec la République française ?",
+    "choices": ["Jules Ferry", "Louis XIV", "Clovis", "Charlemagne"],
+    "answer": 0,
+    "explanation": "Jules Ferry est un homme politique de la IIIe République, fondateur de l'école républicaine. Les trois autres sont des souverains d'Ancien Régime ou du Moyen Âge."
+  },
+  {
+    "id": "NAT146",
+    "q": "De quand date l'appel à la résistance du général de Gaulle ?",
+    "choices": ["Du 18 juin 1940", "Du 8 mai 1945", "Du 11 novembre 1918", "Du 6 juin 1944"],
+    "answer": 0,
+    "explanation": "Depuis Londres, sur les ondes de la BBC, de Gaulle appelle les Français à poursuivre le combat. Cet appel fonde la France libre."
+  },
+  {
+    "id": "NAT147",
+    "q": "Qu'est-ce que la Shoah ?",
+    "choices": ["Le génocide des Juifs d'Europe commis par les nazis pendant la Seconde Guerre mondiale", "Une bataille de la Première Guerre mondiale", "Un traité de paix", "Une fête religieuse"],
+    "answer": 0,
+    "explanation": "Environ six millions de Juifs européens ont été assassinés, dont près de 76 000 déportés depuis la France. La journée du 27 janvier commémore les victimes de l'Holocauste."
+  },
+  {
+    "id": "NAT148",
+    "q": "Quelle œuvre a été écrite par Victor Hugo ?",
+    "choices": ["Les Misérables", "Madame Bovary", "L'Étranger", "Le Petit Prince"],
+    "answer": 0,
+    "explanation": "Victor Hugo a également écrit Notre-Dame de Paris. Madame Bovary est de Flaubert, L'Étranger de Camus, Le Petit Prince de Saint-Exupéry."
+  },
+  {
+    "id": "NAT149",
+    "q": "Quel pays a été une colonie française ?",
+    "choices": ["L'Algérie", "Le Brésil", "L'Inde", "Le Japon"],
+    "answer": 0,
+    "explanation": "L'Algérie a été colonisée à partir de 1830 et est devenue indépendante en 1962. Le Brésil fut portugais, l'Inde britannique, le Japon n'a jamais été colonisé."
+  },
+  {
+    "id": "NAT150",
+    "q": "Depuis quand les Français élisent-ils le président de la République au suffrage universel direct ?",
+    "choices": ["Depuis 1962", "Depuis 1789", "Depuis 1958", "Depuis 1981"],
+    "answer": 0,
+    "explanation": "La réforme est adoptée par référendum en 1962 à l'initiative du général de Gaulle. La première élection au suffrage direct a lieu en 1965."
+  },
+  {
+    "id": "NAT151",
+    "q": "En quelle année l'Union européenne a-t-elle été fondée ?",
+    "choices": ["En 1992", "En 1957", "En 1945", "En 2002"],
+    "answer": 0,
+    "explanation": "Le traité de Maastricht, signé en 1992, crée l'Union européenne. Le traité de Rome de 1957 avait créé la Communauté économique européenne, qui l'a précédée."
+  },
+  {
+    "id": "NAT152",
+    "q": "Quand a eu lieu la Seconde Guerre mondiale ?",
+    "choices": ["De 1939 à 1945", "De 1914 à 1918", "De 1940 à 1944", "De 1936 à 1945"],
+    "answer": 0,
+    "explanation": "Elle commence en septembre 1939 et s'achève en Europe le 8 mai 1945. La France a été occupée de 1940 à 1944."
+  },
+  {
+    "id": "NAT153",
+    "q": "Quand a eu lieu la Première Guerre mondiale ?",
+    "choices": ["De 1914 à 1918", "De 1939 à 1945", "De 1870 à 1871", "De 1900 à 1910"],
+    "answer": 0,
+    "explanation": "La Grande Guerre s'achève par l'armistice du 11 novembre 1918. Elle a fait environ 1,4 million de morts français."
+  },
+  {
+    "id": "NAT154",
+    "q": "Sous quel président a été abolie la peine de mort en France ?",
+    "choices": ["François Mitterrand", "Charles de Gaulle", "Jacques Chirac", "Georges Pompidou"],
+    "answer": 0,
+    "explanation": "La loi du 9 octobre 1981 a été portée par le garde des Sceaux Robert Badinter, sous la présidence de François Mitterrand. L'abolition est inscrite dans la Constitution depuis 2007."
+  },
+  {
+    "id": "NAT155",
+    "q": "Que célèbre-t-on le 8 mai ?",
+    "choices": ["La victoire des Alliés et la fin de la Seconde Guerre mondiale en Europe", "L'armistice de 1918", "La fête du Travail", "La libération de Paris"],
+    "answer": 0,
+    "explanation": "Le 8 mai 1945, l'Allemagne nazie capitule sans condition. C'est un jour férié en France."
+  },
+  {
+    "id": "NAT156",
+    "q": "Quelle est la première étape de la construction européenne en 1951 ?",
+    "choices": ["La création de la Communauté européenne du charbon et de l'acier (CECA)", "La création de l'euro", "La signature du traité de Maastricht", "La création de l'espace Schengen"],
+    "answer": 0,
+    "explanation": "Née du traité de Paris de 1951, à la suite de la déclaration Schuman de 1950, la CECA plaçait le charbon et l'acier sous une autorité commune pour rendre la guerre matériellement impossible."
+  },
+  {
+    "id": "NAT157",
+    "q": "Qui était une figure de la Résistance française pendant la Seconde Guerre mondiale ?",
+    "choices": ["Jean Moulin", "Jules Ferry", "Victor Hugo", "Louis Pasteur"],
+    "answer": 0,
+    "explanation": "Envoyé par de Gaulle, Jean Moulin unifie les mouvements de résistance au sein du Conseil national de la Résistance en 1943. Arrêté et torturé, il meurt la même année."
+  },
+  {
+    "id": "NAT158",
+    "q": "Quelle mer se situe entre la France et l'Angleterre ?",
+    "choices": ["La Manche", "La mer Méditerranée", "La mer Baltique", "La mer Noire"],
+    "answer": 0,
+    "explanation": "La Manche sépare la France du Royaume-Uni. Elle est franchie depuis 1994 par le tunnel sous la Manche."
+  },
+  {
+    "id": "NAT159",
+    "q": "Le 11 novembre est un jour férié. À quoi correspond cette date ?",
+    "choices": ["À l'armistice de 1918, qui met fin à la Première Guerre mondiale", "À la victoire de 1945", "À la fête nationale", "À la libération de Paris"],
+    "answer": 0,
+    "explanation": "On honore ce jour-là la mémoire de tous les morts pour la France. Des cérémonies ont lieu devant les monuments aux morts de chaque commune."
+  },
+  {
+    "id": "NAT160",
+    "q": "Depuis quand l'esclavage a-t-il été aboli en France ?",
+    "choices": ["Depuis 1848", "Depuis 1789", "Depuis 1794", "Depuis 1881"],
+    "answer": 0,
+    "explanation": "Aboli une première fois en 1794, l'esclavage est rétabli par Napoléon en 1802 puis définitivement aboli par le décret du 27 avril 1848. Le 10 mai commémore cette abolition."
+  },
+  {
+    "id": "NAT161",
+    "q": "Qui a aboli l'esclavage en France ?",
+    "choices": ["Victor Schoelcher", "Victor Hugo", "Jules Ferry", "Napoléon Ier"],
+    "answer": 0,
+    "explanation": "Victor Schoelcher, sous-secrétaire d'État aux colonies en 1848, rédige le décret d'abolition. Il repose au Panthéon."
+  },
+  {
+    "id": "NAT162",
+    "q": "Depuis quelle année l'école publique est-elle gratuite ?",
+    "choices": ["Depuis 1881", "Depuis 1789", "Depuis 1905", "Depuis 1945"],
+    "answer": 0,
+    "explanation": "La loi du 16 juin 1881 instaure la gratuité de l'enseignement primaire public. La loi de 1882 la rendra obligatoire et laïque."
+  },
+  {
+    "id": "NAT163",
+    "q": "Quelle chaîne de montagnes est située entre la France et l'Espagne ?",
+    "choices": ["Les Pyrénées", "Les Alpes", "Le Jura", "Les Vosges"],
+    "answer": 0,
+    "explanation": "Les Pyrénées forment la frontière naturelle avec l'Espagne, sur environ 430 km. La principauté d'Andorre y est enclavée."
+  },
+  {
+    "id": "NAT164",
+    "q": "En 1944, qu'est-ce qui a changé pour les femmes ?",
+    "choices": ["Elles obtiennent le droit de vote et d'éligibilité", "Elles obtiennent le droit de travailler", "Elles obtiennent le droit de divorcer", "Elles obtiennent le droit d'étudier"],
+    "answer": 0,
+    "explanation": "L'ordonnance du 21 avril 1944 accorde le droit de vote aux femmes. Elles votent pour la première fois aux élections municipales d'avril 1945."
+  },
+  {
+    "id": "NAT165",
+    "q": "Quelle organisation a été créée en 1945 après la Seconde Guerre mondiale ?",
+    "choices": ["L'Organisation des Nations unies (ONU)", "L'Union européenne", "L'OTAN", "Le Conseil de l'Europe"],
+    "answer": 0,
+    "explanation": "L'ONU est fondée en 1945 pour maintenir la paix et la sécurité internationales. La France est l'un des cinq membres permanents du Conseil de sécurité."
+  },
+  {
+    "id": "NAT166",
+    "q": "En quelle année l'euro est-il devenu la monnaie officielle de la France ?",
+    "choices": ["En 2002", "En 1992", "En 1995", "En 2010"],
+    "answer": 0,
+    "explanation": "Les pièces et billets en euros sont entrés en circulation le 1er janvier 2002, remplaçant le franc. L'euro existait déjà sous forme scripturale depuis 1999."
+  },
+  {
+    "id": "NAT167",
+    "q": "Lors de la Seconde Guerre mondiale, à quelle date la ville de Paris a-t-elle été libérée ?",
+    "choices": ["En août 1944", "En juin 1940", "En mai 1945", "En juin 1944"],
+    "answer": 0,
+    "explanation": "Paris est libérée le 25 août 1944, après une insurrection de la Résistance et l'arrivée de la 2e division blindée du général Leclerc."
+  },
+  {
+    "id": "NAT168",
+    "q": "Quel était le principal port français impliqué dans la traite négrière au XVIIIe siècle ?",
+    "choices": ["Nantes", "Marseille", "Calais", "Strasbourg"],
+    "answer": 0,
+    "explanation": "Nantes fut le premier port négrier français, devant Bordeaux et La Rochelle. La ville a inauguré en 2012 un Mémorial de l'abolition de l'esclavage."
+  },
+  {
+    "id": "NAT169",
+    "q": "Quel célèbre philosophe des Lumières a dénoncé l'esclavage ?",
+    "choices": ["Montesquieu", "Napoléon Ier", "Louis XIV", "Richelieu"],
+    "answer": 0,
+    "explanation": "Dans « De l'esprit des lois » (1748), Montesquieu dénonce l'esclavage par l'ironie. Condorcet et Diderot l'ont également combattu."
+  },
+  {
+    "id": "NAT170",
+    "q": "Quel peintre est français ?",
+    "choices": ["Claude Monet", "Pablo Picasso", "Vincent Van Gogh", "Léonard de Vinci"],
+    "answer": 0,
+    "explanation": "Claude Monet est le chef de file de l'impressionnisme. Picasso était espagnol, Van Gogh néerlandais et Léonard de Vinci italien, même s'il a fini sa vie en France."
+  },
+  {
+    "id": "NAT171",
+    "q": "Quel plat est une spécialité de la cuisine française ?",
+    "choices": ["La blanquette de veau", "La paella", "Les sushis", "Le goulasch"],
+    "answer": 0,
+    "explanation": "Le repas gastronomique des Français est inscrit au patrimoine culturel immatériel de l'UNESCO depuis 2010. La paella est espagnole, les sushis japonais, le goulasch hongrois."
+  },
+  {
+    "id": "NAT172",
+    "q": "Qui était Marie Curie ?",
+    "choices": ["Une scientifique, deux fois prix Nobel, pionnière de la radioactivité", "Une reine de France", "Une résistante", "Une romancière"],
+    "answer": 0,
+    "explanation": "Née en Pologne et naturalisée française, elle reçoit le Nobel de physique en 1903 et celui de chimie en 1911. Elle est entrée au Panthéon en 1995."
+  },
+  {
+    "id": "NAT173",
+    "q": "Qui a peint « La Liberté guidant le peuple » ?",
+    "choices": ["Eugène Delacroix", "Claude Monet", "Auguste Renoir", "Paul Cézanne"],
+    "answer": 0,
+    "explanation": "Peint en 1830 après les Trois Glorieuses, ce tableau conservé au Louvre représente la Liberté coiffée d'un bonnet phrygien, brandissant le drapeau tricolore."
+  },
+  {
+    "id": "NAT174",
+    "q": "Dans quel grand musée parisien est exposée la Joconde ?",
+    "choices": ["Au musée du Louvre", "Au musée d'Orsay", "Au Centre Pompidou", "Au musée Rodin"],
+    "answer": 0,
+    "explanation": "Peinte par Léonard de Vinci, la Joconde est conservée au Louvre, le musée le plus visité du monde."
+  },
+  {
+    "id": "NAT175",
+    "q": "Quel château célèbre se trouve près de Paris et symbolise le pouvoir royal de Louis XIV ?",
+    "choices": ["Le château de Versailles", "Le château de Chambord", "Le château de Chenonceau", "Le Mont-Saint-Michel"],
+    "answer": 0,
+    "explanation": "Louis XIV y installe la cour en 1682. Versailles incarne la monarchie absolue et est aujourd'hui classé au patrimoine mondial de l'UNESCO."
+  },
+  {
+    "id": "NAT176",
+    "q": "Où peut-on voir des peintures préhistoriques en France ?",
+    "choices": ["Dans les grottes de Lascaux, en Dordogne", "Au château de Versailles", "Dans les Alpes", "Au musée d'Orsay"],
+    "answer": 0,
+    "explanation": "Découverte en 1940, la grotte de Lascaux abrite des peintures vieilles d'environ 18 000 ans. La grotte Chauvet, en Ardèche, est plus ancienne encore."
+  },
+  {
+    "id": "NAT177",
+    "q": "Quel peintre célèbre a peint les Nymphéas ?",
+    "choices": ["Claude Monet", "Eugène Delacroix", "Auguste Rodin", "Édouard Manet"],
+    "answer": 0,
+    "explanation": "Monet a peint cette série dans son jardin de Giverny. Les grands panneaux sont exposés au musée de l'Orangerie, à Paris."
+  },
+  {
+    "id": "NAT178",
+    "q": "Pendant quelles journées peut-on visiter gratuitement des lieux culturels en France ?",
+    "choices": ["Les Journées européennes du patrimoine", "Les Journées de la laïcité", "Les Journées du citoyen", "Les Journées de l'Europe"],
+    "answer": 0,
+    "explanation": "Chaque troisième week-end de septembre, monuments, musées et bâtiments officiels habituellement fermés ouvrent gratuitement leurs portes."
+  },
+  {
+    "id": "NAT179",
+    "q": "Que symbolise le 1er mai ?",
+    "choices": ["La fête du Travail et les luttes des travailleurs", "La fête nationale", "La victoire de 1945", "La fête de la musique"],
+    "answer": 0,
+    "explanation": "Le 1er mai commémore la lutte pour la journée de huit heures. C'est le seul jour de l'année obligatoirement chômé et payé pour tous les salariés."
+  },
+  {
+    "id": "NAT180",
+    "q": "Qui était Monsieur Rouget de Lisle ?",
+    "choices": ["L'auteur de La Marseillaise", "Un président de la République", "Un peintre impressionniste", "Un philosophe des Lumières"],
+    "answer": 0,
+    "explanation": "Officier en garnison à Strasbourg, il écrit et compose le chant en avril 1792. Devenu hymne national en 1795, il s'appelait à l'origine « Chant de guerre pour l'armée du Rhin »."
+  },
+  {
+    "id": "NAT181",
+    "q": "À quelle occasion a été construite la tour Eiffel ?",
+    "choices": ["Pour l'Exposition universelle de 1889", "Pour les Jeux olympiques de 1900", "Pour le centenaire de Napoléon", "Pour la libération de Paris"],
+    "answer": 0,
+    "explanation": "Construite par l'ingénieur Gustave Eiffel pour le centenaire de la Révolution, elle devait être démontée au bout de vingt ans. C'est aujourd'hui le monument payant le plus visité au monde."
+  },
+  {
+    "id": "NAT182",
+    "q": "Quelle chaîne de montagnes est située entre la France et l'Italie ?",
+    "choices": ["Les Alpes", "Les Pyrénées", "Le Massif central", "Les Vosges"],
+    "answer": 0,
+    "explanation": "Les Alpes marquent la frontière avec l'Italie et la Suisse. Le mont Blanc, point culminant, se trouve à la frontière franco-italienne."
+  },
+  {
+    "id": "NAT183",
+    "q": "Qui était Molière ?",
+    "choices": ["Un auteur de théâtre et comédien du XVIIe siècle", "Un peintre impressionniste", "Un roi de France", "Un compositeur"],
+    "answer": 0,
+    "explanation": "Auteur du Malade imaginaire, de L'Avare et du Tartuffe, il est le plus grand auteur comique français. Le français est souvent appelé « la langue de Molière »."
+  },
+  {
+    "id": "NAT184",
+    "q": "Qui était Charles Baudelaire ?",
+    "choices": ["Un poète, auteur des Fleurs du mal", "Un peintre", "Un homme politique", "Un scientifique"],
+    "answer": 0,
+    "explanation": "Publié en 1857, Les Fleurs du mal est l'un des recueils majeurs de la poésie française. L'ouvrage fut d'abord condamné pour outrage aux bonnes mœurs."
+  },
+  {
+    "id": "NAT185",
+    "q": "Qui était George Sand ?",
+    "choices": ["Une romancière française du XIXe siècle", "Une reine d'Angleterre", "Une peintre impressionniste", "Une scientifique"],
+    "answer": 0,
+    "explanation": "De son vrai nom Aurore Dupin, elle publiait sous un nom d'homme. Figure de l'émancipation féminine, elle a écrit La Mare au diable et La Petite Fadette."
+  },
+  {
+    "id": "NAT186",
+    "q": "Qui était Simone de Beauvoir ?",
+    "choices": ["Une écrivaine et philosophe, figure majeure du féminisme", "Une femme politique", "Une actrice", "Une résistante"],
+    "answer": 0,
+    "explanation": "Autrice du Deuxième Sexe (1949), ouvrage fondateur de la pensée féministe : « On ne naît pas femme, on le devient. »"
+  },
+  {
+    "id": "NAT187",
+    "q": "Qui était Albert Camus ?",
+    "choices": ["Un écrivain et philosophe, prix Nobel de littérature", "Un peintre", "Un président de la République", "Un compositeur"],
+    "answer": 0,
+    "explanation": "Auteur de L'Étranger et de La Peste, né en Algérie française, résistant, il reçoit le prix Nobel de littérature en 1957."
+  },
+  {
+    "id": "NAT188",
+    "q": "Qui était Marguerite Yourcenar ?",
+    "choices": ["Une écrivaine, première femme élue à l'Académie française", "Une peintre", "Une reine de France", "Une chanteuse"],
+    "answer": 0,
+    "explanation": "Élue à l'Académie française en 1980, elle est notamment l'autrice des Mémoires d'Hadrien. L'Académie n'avait accueilli que des hommes depuis sa fondation en 1635."
+  },
+  {
+    "id": "NAT189",
+    "q": "Qui était Paul Cézanne ?",
+    "choices": ["Un peintre français, précurseur de l'art moderne", "Un écrivain", "Un sculpteur", "Un architecte"],
+    "answer": 0,
+    "explanation": "Originaire d'Aix-en-Provence, il a peint de nombreuses fois la montagne Sainte-Victoire. Son œuvre a ouvert la voie au cubisme."
+  },
+  {
+    "id": "NAT190",
+    "q": "Qui était Auguste Rodin ?",
+    "choices": ["Un sculpteur français, auteur du Penseur", "Un peintre impressionniste", "Un poète", "Un compositeur"],
+    "answer": 0,
+    "explanation": "On lui doit Le Penseur, Le Baiser et Les Bourgeois de Calais. Le musée Rodin, à Paris, conserve ses œuvres."
+  },
+  {
+    "id": "NAT191",
+    "q": "Qui était un célèbre compositeur français ?",
+    "choices": ["Claude Debussy", "Ludwig van Beethoven", "Wolfgang Amadeus Mozart", "Johann Sebastian Bach"],
+    "answer": 0,
+    "explanation": "Debussy, auteur de Clair de lune et de La Mer, est une figure majeure de la musique française, avec Maurice Ravel et Hector Berlioz. Les trois autres compositeurs sont allemands ou autrichiens."
+  },
+  {
+    "id": "NAT192",
+    "q": "Qui était Auguste Renoir ?",
+    "choices": ["Un peintre impressionniste français", "Un sculpteur", "Un écrivain", "Un cinéaste"],
+    "answer": 0,
+    "explanation": "Auteur du Bal du moulin de la Galette, il est l'un des grands noms de l'impressionnisme, aux côtés de Monet, Degas et Pissarro."
+  },
+  {
+    "id": "NAT193",
+    "q": "Quel musée est situé à Paris ?",
+    "choices": ["Le musée du Louvre", "Le musée du Prado", "La galerie des Offices", "Le British Museum"],
+    "answer": 0,
+    "explanation": "Paris compte aussi le musée d'Orsay, le Centre Pompidou et le musée Rodin. Le Prado est à Madrid, les Offices à Florence et le British Museum à Londres."
+  },
+  {
+    "id": "NAT194",
+    "q": "Quel monument historique se trouve sur une île en Normandie ?",
+    "choices": ["Le Mont-Saint-Michel", "Le château de Chambord", "La cathédrale de Reims", "Le Palais des Papes"],
+    "answer": 0,
+    "explanation": "Abbaye construite sur un îlot rocheux entouré par les plus grandes marées d'Europe, le Mont-Saint-Michel est classé au patrimoine mondial de l'UNESCO."
+  },
+  {
+    "id": "NAT195",
+    "q": "Quelle ville française fait partie des 10 plus grandes métropoles du pays ?",
+    "choices": ["Lyon", "Colmar", "Arles", "Vannes"],
+    "answer": 0,
+    "explanation": "Les principales villes françaises sont Paris, Marseille, Lyon, Toulouse, Nice, Nantes, Montpellier, Strasbourg, Bordeaux et Lille."
+  },
+  {
+    "id": "NAT196",
+    "q": "Quelle île fait partie des Antilles françaises ?",
+    "choices": ["La Martinique", "La Corse", "La Réunion", "La Sardaigne"],
+    "answer": 0,
+    "explanation": "Les Antilles françaises comprennent la Martinique, la Guadeloupe, Saint-Martin et Saint-Barthélemy, dans la mer des Caraïbes."
+  },
+  {
+    "id": "NAT197",
+    "q": "Quelle île est française ?",
+    "choices": ["La Corse", "La Sardaigne", "La Sicile", "Majorque"],
+    "answer": 0,
+    "explanation": "La Corse est une collectivité territoriale unique en Méditerranée. La Sardaigne et la Sicile sont italiennes, Majorque est espagnole."
+  },
+  {
+    "id": "NAT198",
+    "q": "Quelle est la plus haute montagne de France ?",
+    "choices": ["Le mont Blanc", "Le mont Ventoux", "Le puy de Sancy", "Le pic du Midi"],
+    "answer": 0,
+    "explanation": "Culminant à plus de 4 800 mètres dans les Alpes, le mont Blanc est aussi le sommet le plus élevé d'Europe occidentale."
+  },
+  {
+    "id": "NAT199",
+    "q": "Quelle île française est située dans l'océan Indien ?",
+    "choices": ["La Réunion", "La Martinique", "La Corse", "La Guadeloupe"],
+    "answer": 0,
+    "explanation": "La Réunion est un département et une région d'outre-mer, situé à l'est de Madagascar. Mayotte, également française, se trouve aussi dans l'océan Indien."
+  },
+  {
+    "id": "NAT200",
+    "q": "Quel département français a une frontière avec le Brésil ?",
+    "choices": ["La Guyane", "La Martinique", "La Réunion", "Mayotte"],
+    "answer": 0,
+    "explanation": "La Guyane, en Amérique du Sud, partage une frontière avec le Brésil et le Suriname. C'est la plus longue frontière terrestre de la France."
+  },
+  {
+    "id": "NAT201",
+    "q": "De quelle ville française décolle la fusée Ariane ?",
+    "choices": ["Kourou, en Guyane", "Toulouse", "Brest", "Marseille"],
+    "answer": 0,
+    "explanation": "Le Centre spatial guyanais de Kourou est la base de lancement européenne. Sa proximité avec l'équateur facilite la mise en orbite des satellites."
+  },
+  {
+    "id": "NAT202",
+    "q": "Quelle mer ou quel océan borde la France métropolitaine ?",
+    "choices": ["L'océan Atlantique", "L'océan Pacifique", "La mer Noire", "La mer Caspienne"],
+    "answer": 0,
+    "explanation": "La France métropolitaine est bordée par la mer du Nord, la Manche, l'océan Atlantique et la mer Méditerranée."
+  },
+  {
+    "id": "NAT203",
+    "q": "Quelle île est un département d'outre-mer français ?",
+    "choices": ["La Guadeloupe", "La Corse", "Madagascar", "Haïti"],
+    "answer": 0,
+    "explanation": "Les cinq départements et régions d'outre-mer sont la Guadeloupe, la Martinique, la Guyane, La Réunion et Mayotte. La Corse, elle, fait partie de la France métropolitaine."
+  },
+  {
+    "id": "NAT204",
+    "q": "Qu'est-ce que la France d'outre-mer ?",
+    "choices": ["L'ensemble des territoires français situés hors du continent européen", "Les anciennes colonies devenues indépendantes", "Les régions frontalières", "Les ambassades françaises"],
+    "answer": 0,
+    "explanation": "Elle comprend les cinq départements et régions d'outre-mer, ainsi que des collectivités comme la Polynésie française, la Nouvelle-Calédonie, Wallis-et-Futuna, Saint-Pierre-et-Miquelon."
+  },
+  {
+    "id": "NAT205",
+    "q": "Quelle est la population approximative de la France en 2025 ?",
+    "choices": ["Environ 68 millions d'habitants", "Environ 45 millions", "Environ 90 millions", "Environ 30 millions"],
+    "answer": 0,
+    "explanation": "Environ 68 millions d'habitants, outre-mer compris. La France est le deuxième pays le plus peuplé de l'Union européenne, après l'Allemagne."
+  },
+  {
+    "id": "NAT206",
+    "q": "Quel est le principal port maritime de France ?",
+    "choices": ["Marseille", "Bordeaux", "Nantes", "Calais"],
+    "answer": 0,
+    "explanation": "Le Grand Port maritime de Marseille est le premier port français et l'un des principaux de Méditerranée. Le Havre est le premier port pour les conteneurs."
+  },
+  {
+    "id": "NAT207",
+    "q": "Combien y a-t-il de régions en France métropolitaine ?",
+    "choices": ["13", "22", "18", "10"],
+    "answer": 0,
+    "explanation": "La réforme de 2016 a réduit leur nombre de 22 à 13. En ajoutant les 5 régions d'outre-mer, la France compte 18 régions au total."
+  },
+  {
+    "id": "NAT208",
+    "q": "Quelle île française se trouve au sud-est du continent africain ?",
+    "choices": ["Mayotte", "La Martinique", "La Corse", "La Guadeloupe"],
+    "answer": 0,
+    "explanation": "Mayotte est située dans le canal du Mozambique, dans l'archipel des Comores. Elle est devenue département français en 2011."
+  },
+  {
+    "id": "NAT209",
+    "q": "Quel est le chef-lieu de la région Auvergne-Rhône-Alpes ?",
+    "choices": ["Lyon", "Grenoble", "Clermont-Ferrand", "Saint-Étienne"],
+    "answer": 0,
+    "explanation": "Lyon est la troisième ville de France par sa population. Son Vieux Lyon est classé au patrimoine mondial de l'UNESCO."
+  },
+  {
+    "id": "NAT210",
+    "q": "Quel est le chef-lieu de la région Bretagne ?",
+    "choices": ["Rennes", "Brest", "Quimper", "Nantes"],
+    "answer": 0,
+    "explanation": "Rennes est la capitale régionale de la Bretagne. Nantes, souvent associée à la Bretagne historique, appartient administrativement aux Pays de la Loire."
+  },
+  {
+    "id": "NAT211",
+    "q": "Quel est le chef-lieu de la région Provence-Alpes-Côte d'Azur ?",
+    "choices": ["Marseille", "Nice", "Toulon", "Avignon"],
+    "answer": 0,
+    "explanation": "Marseille, deuxième ville de France, est aussi la plus ancienne : elle a été fondée vers 600 av. J.-C. par des Grecs de Phocée."
+  },
+  {
+    "id": "NAT212",
+    "q": "Quel est le 101e département français depuis 2011 ?",
+    "choices": ["Mayotte", "La Réunion", "La Guyane", "La Corse"],
+    "answer": 0,
+    "explanation": "Mayotte est devenue le 101e département français le 31 mars 2011, à la suite d'un référendum local en 2009."
+  },
+  {
+    "id": "NAT213",
+    "q": "Quelle région française est réputée pour ses stations de ski ?",
+    "choices": ["Auvergne-Rhône-Alpes", "Les Hauts-de-France", "La Normandie", "Le Centre-Val de Loire"],
+    "answer": 0,
+    "explanation": "Les Alpes, en Auvergne-Rhône-Alpes, accueillent les plus grandes stations françaises. Les Pyrénées, en Occitanie, sont l'autre grand massif skiable."
+  },
+  {
+    "id": "NAT214",
+    "q": "Quel fleuve traverse Paris ?",
+    "choices": ["La Seine", "La Loire", "Le Rhône", "La Garonne"],
+    "answer": 0,
+    "explanation": "La Seine prend sa source en Bourgogne et se jette dans la Manche au Havre. Ses berges parisiennes sont classées au patrimoine mondial de l'UNESCO."
+  }
+]

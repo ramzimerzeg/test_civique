@@ -1,0 +1,394 @@
+[
+  {
+    "id": "NAT039",
+    "q": "Comment est désigné le Premier ministre ?",
+    "choices": ["Il est nommé par le président de la République", "Il est élu au suffrage universel direct", "Il est élu par les députés", "Il est tiré au sort"],
+    "answer": 0,
+    "explanation": "Le président nomme le Premier ministre, qui doit disposer de la confiance de l'Assemblée nationale. Le président nomme ensuite les ministres sur proposition du Premier ministre."
+  },
+  {
+    "id": "NAT040",
+    "q": "Qui peut se présenter aux élections présidentielles ?",
+    "choices": ["Tout citoyen français majeur, jouissant de ses droits civiques et parrainé par 500 élus", "Tout habitant de la France", "Tout ressortissant de l'Union européenne", "Uniquement les anciens ministres"],
+    "answer": 0,
+    "explanation": "Conditions : nationalité française, 18 ans révolus, inscription sur les listes électorales, jouissance des droits civiques, compte de campagne et 500 parrainages d'élus."
+  },
+  {
+    "id": "NAT041",
+    "q": "À qui appartient la souveraineté nationale ?",
+    "choices": ["Au peuple, qui l'exerce par ses représentants et par référendum", "Au président de la République", "Au Parlement seul", "Aux juges"],
+    "answer": 0,
+    "explanation": "Article 3 de la Constitution. Aucune section du peuple ni aucun individu ne peut s'attribuer l'exercice de la souveraineté."
+  },
+  {
+    "id": "NAT042",
+    "q": "Qui est élu lors des élections municipales ?",
+    "choices": ["Les conseillers municipaux", "Le maire directement", "Le préfet", "Les députés"],
+    "answer": 0,
+    "explanation": "Les habitants élisent les conseillers municipaux pour 6 ans. Ce sont ensuite les conseillers qui élisent le maire parmi eux."
+  },
+  {
+    "id": "NAT043",
+    "q": "L'inscription sur les listes électorales est :",
+    "choices": ["obligatoire", "facultative", "réservée aux propriétaires", "payante"],
+    "answer": 0,
+    "explanation": "Le code électoral rend l'inscription obligatoire. Elle est automatique pour les jeunes recensés à 16 ans ; dans les autres cas (naturalisation, déménagement), il faut faire la démarche. Voter, en revanche, n'est pas obligatoire."
+  },
+  {
+    "id": "NAT044",
+    "q": "Quelle condition est nécessaire pour voter aux élections présidentielles ?",
+    "choices": ["Être de nationalité française, majeur, inscrit et jouir de ses droits civiques", "Résider en France depuis 10 ans", "Payer des impôts", "Être propriétaire"],
+    "answer": 0,
+    "explanation": "L'élection présidentielle et les législatives sont réservées aux citoyens français. Les ressortissants de l'Union européenne ne votent qu'aux municipales et aux européennes."
+  },
+  {
+    "id": "NAT045",
+    "q": "Quelle condition faut-il remplir pour être candidat aux élections municipales ?",
+    "choices": ["Avoir 18 ans, être français ou ressortissant de l'UE et être inscrit sur la liste électorale de la commune", "Être né dans la commune", "Être propriétaire dans la commune", "Avoir déjà été élu"],
+    "answer": 0,
+    "explanation": "Il faut être électeur de la commune ou y payer des impôts locaux. Un ressortissant de l'UE peut être conseiller municipal, mais ne peut être ni maire ni adjoint."
+  },
+  {
+    "id": "NAT046",
+    "q": "Parmi ces autorités, laquelle est élue ?",
+    "choices": ["Le maire", "Le préfet", "Le procureur de la République", "Le recteur d'académie"],
+    "answer": 0,
+    "explanation": "Le maire est élu par le conseil municipal, lui-même élu par les habitants. Le préfet, le procureur et le recteur sont nommés par l'État."
+  },
+  {
+    "id": "NAT047",
+    "q": "Quelles sont les fonctions du maire ?",
+    "choices": ["Exécuter les décisions du conseil municipal, être officier d'état civil et assurer la police municipale", "Voter les lois", "Juger les délits", "Nommer les préfets"],
+    "answer": 0,
+    "explanation": "Le maire a une double casquette : représentant de la commune (budget, écoles, urbanisme) et agent de l'État (état civil, élections, sécurité)."
+  },
+  {
+    "id": "NAT048",
+    "q": "Qui peut se présenter aux élections présidentielles ?",
+    "choices": ["Un citoyen français d'au moins 18 ans réunissant 500 parrainages d'élus", "Un citoyen français d'au moins 40 ans", "Toute personne résidant en France", "Uniquement un membre d'un parti politique"],
+    "answer": 0,
+    "explanation": "Depuis 2011, l'âge minimum est de 18 ans. Les 500 parrainages doivent venir d'élus d'au moins 30 départements différents et sont rendus publics."
+  },
+  {
+    "id": "NAT049",
+    "q": "Une personne sans accès à internet veut s'inscrire sur les listes électorales. Où peut-elle le faire ?",
+    "choices": ["À la mairie de son domicile", "À la préfecture", "Au commissariat", "Au tribunal"],
+    "answer": 0,
+    "explanation": "L'inscription se fait en mairie, sur place ou par courrier, avec une pièce d'identité et un justificatif de domicile. Le service en ligne n'est qu'une possibilité supplémentaire."
+  },
+  {
+    "id": "NAT050",
+    "q": "À quel âge peut-on devenir électeur ?",
+    "choices": ["À 18 ans", "À 16 ans", "À 21 ans", "À 25 ans"],
+    "answer": 0,
+    "explanation": "La majorité électorale coïncide avec la majorité civile, fixée à 18 ans depuis 1974."
+  },
+  {
+    "id": "NAT051",
+    "q": "En France, est-ce obligatoire de voter ?",
+    "choices": ["Non, c'est un droit et un devoir civique, mais pas une obligation légale", "Oui, sous peine d'amende", "Oui, sauf pour les personnes âgées", "Oui, uniquement pour la présidentielle"],
+    "answer": 0,
+    "explanation": "Le vote n'est obligatoire que pour les sénateurs, tenus de participer à l'élection. Pour les citoyens, la carte électorale rappelle que « voter est un droit, c'est aussi un devoir civique »."
+  },
+  {
+    "id": "NAT052",
+    "q": "A-t-on le droit de ne pas respecter une loi ?",
+    "choices": ["Non : la loi s'impose à tous, on peut en demander la modification mais pas s'en affranchir", "Oui, si on n'est pas d'accord avec elle", "Oui, si elle est contraire à ses convictions", "Oui, si on ne la connaissait pas"],
+    "answer": 0,
+    "explanation": "Nul n'est censé ignorer la loi. On peut la contester par le vote, la pétition, la manifestation ou le recours en justice, mais on doit la respecter tant qu'elle est en vigueur."
+  },
+  {
+    "id": "NAT053",
+    "q": "Comment sont désignés les députés ?",
+    "choices": ["Ils sont élus au suffrage universel direct pour 5 ans", "Ils sont nommés par le président", "Ils sont élus par les maires", "Ils sont tirés au sort"],
+    "answer": 0,
+    "explanation": "Les 577 députés sont élus lors des élections législatives, au scrutin majoritaire à deux tours, dans le cadre d'une circonscription."
+  },
+  {
+    "id": "NAT054",
+    "q": "Qui vote les lois ?",
+    "choices": ["Le Parlement, c'est-à-dire l'Assemblée nationale et le Sénat", "Le président de la République", "Le gouvernement", "Le Conseil constitutionnel"],
+    "answer": 0,
+    "explanation": "Le Parlement détient le pouvoir législatif. En cas de désaccord persistant entre les deux chambres, le gouvernement peut donner le dernier mot à l'Assemblée nationale."
+  },
+  {
+    "id": "NAT055",
+    "q": "La séparation des pouvoirs est un principe fondamental. Quels sont les trois pouvoirs concernés ?",
+    "choices": ["Le pouvoir exécutif, le pouvoir législatif et le pouvoir judiciaire", "Le pouvoir civil, militaire et religieux", "Le pouvoir national, régional et local", "Le pouvoir économique, social et culturel"],
+    "answer": 0,
+    "explanation": "Théorisée par Montesquieu : l'exécutif applique la loi (président et gouvernement), le législatif la vote (Parlement), le judiciaire la fait respecter (juges)."
+  },
+  {
+    "id": "NAT056",
+    "q": "Qu'est-ce que l'État de droit ?",
+    "choices": ["Un État où tous, y compris les gouvernants, sont soumis au droit", "Un État où le président décide seul", "Un État sans lois", "Un État dirigé par les juges"],
+    "answer": 0,
+    "explanation": "L'État de droit suppose une hiérarchie des normes, l'égalité devant la loi et l'existence de juges indépendants capables de sanctionner l'administration elle-même."
+  },
+  {
+    "id": "NAT057",
+    "q": "Quelles sont les durées du mandat du conseil municipal et du maire ?",
+    "choices": ["6 ans pour l'un comme pour l'autre", "5 ans pour les deux", "6 ans pour le conseil, 3 ans pour le maire", "4 ans pour les deux"],
+    "answer": 0,
+    "explanation": "Les conseillers municipaux sont élus pour 6 ans et élisent le maire pour la même durée, lors de leur première réunion."
+  },
+  {
+    "id": "NAT058",
+    "q": "Qui est élu lors des élections législatives ?",
+    "choices": ["Les députés", "Les sénateurs", "Le président de la République", "Les conseillers régionaux"],
+    "answer": 0,
+    "explanation": "Les législatives désignent les 577 députés de l'Assemblée nationale. Les sénateurs, eux, sont élus au suffrage indirect par des grands électeurs."
+  },
+  {
+    "id": "NAT059",
+    "q": "Quelle est la durée du mandat du président de la République française ?",
+    "choices": ["5 ans", "7 ans", "4 ans", "6 ans"],
+    "answer": 0,
+    "explanation": "Le quinquennat a été adopté par référendum en 2000 et appliqué à partir de 2002. Nul ne peut exercer plus de deux mandats consécutifs."
+  },
+  {
+    "id": "NAT060",
+    "q": "Quelle est la durée du mandat des députés ?",
+    "choices": ["5 ans", "6 ans", "4 ans", "7 ans"],
+    "answer": 0,
+    "explanation": "Le mandat est de 5 ans, sauf dissolution de l'Assemblée nationale par le président de la République, qui provoque de nouvelles élections."
+  },
+  {
+    "id": "NAT061",
+    "q": "Quelle est la durée du mandat des sénateurs ?",
+    "choices": ["6 ans", "5 ans", "9 ans", "3 ans"],
+    "answer": 0,
+    "explanation": "Les 348 sénateurs sont élus pour 6 ans, le Sénat étant renouvelé par moitié tous les 3 ans. Le Sénat ne peut pas être dissous."
+  },
+  {
+    "id": "NAT062",
+    "q": "Qui dirige l'action du gouvernement ?",
+    "choices": ["Le Premier ministre", "Le président de la République", "Le président de l'Assemblée nationale", "Le préfet"],
+    "answer": 0,
+    "explanation": "Article 21 de la Constitution : « Le Premier ministre dirige l'action du gouvernement. » Il assure l'exécution des lois et dispose du pouvoir réglementaire."
+  },
+  {
+    "id": "NAT063",
+    "q": "En France, est-ce possible d'adhérer à un parti politique ?",
+    "choices": ["Oui, chacun est libre d'adhérer ou non au parti de son choix", "Non, c'est interdit", "Oui, mais un seul parti est autorisé", "Oui, avec l'autorisation du préfet"],
+    "answer": 0,
+    "explanation": "Article 4 de la Constitution : les partis se forment et exercent leur activité librement. Le pluralisme politique est une garantie de la démocratie."
+  },
+  {
+    "id": "NAT064",
+    "q": "Qui sanctionne l'auteur d'un vol ?",
+    "choices": ["Le juge, au sein d'un tribunal", "Le maire", "Le préfet", "La victime elle-même"],
+    "answer": 0,
+    "explanation": "Seule la justice peut prononcer une peine. Le vol est un délit jugé par le tribunal correctionnel. Se faire justice soi-même est interdit et puni."
+  },
+  {
+    "id": "NAT065",
+    "q": "Qui gère les collèges publics ?",
+    "choices": ["Le département", "La commune", "La région", "L'État seul"],
+    "answer": 0,
+    "explanation": "Répartition à retenir : la commune pour les écoles maternelles et élémentaires, le département pour les collèges, la région pour les lycées. Les enseignants sont payés par l'État."
+  },
+  {
+    "id": "NAT066",
+    "q": "Qui gère les écoles primaires et maternelles publiques ?",
+    "choices": ["La commune", "Le département", "La région", "Le préfet"],
+    "answer": 0,
+    "explanation": "La commune construit et entretient les écoles, gère la cantine, les activités périscolaires et inscrit les enfants. Les programmes et les enseignants relèvent de l'État."
+  },
+  {
+    "id": "NAT067",
+    "q": "Comment sont désignés les maires ?",
+    "choices": ["Ils sont élus par le conseil municipal", "Ils sont élus directement par les habitants", "Ils sont nommés par le préfet", "Ils sont nommés par le président"],
+    "answer": 0,
+    "explanation": "Les habitants élisent les conseillers municipaux ; ceux-ci élisent ensuite le maire parmi eux lors de la première séance du conseil."
+  },
+  {
+    "id": "NAT068",
+    "q": "Quelle collectivité territoriale est responsable des transports régionaux ?",
+    "choices": ["La région", "La commune", "Le département", "L'État"],
+    "answer": 0,
+    "explanation": "La région gère les TER, les lycées, la formation professionnelle et le développement économique."
+  },
+  {
+    "id": "NAT069",
+    "q": "Quelle est l'une des voies possibles pour modifier la Constitution ?",
+    "choices": ["Le référendum, ou le vote du Congrès réuni à Versailles à la majorité des trois cinquièmes", "Une décision du président seul", "Un vote du conseil municipal", "Une décision du Conseil constitutionnel"],
+    "answer": 0,
+    "explanation": "La révision (article 89) est votée en termes identiques par les deux assemblées, puis approuvée soit par référendum, soit par le Congrès (députés et sénateurs réunis) aux trois cinquièmes."
+  },
+  {
+    "id": "NAT070",
+    "q": "Qui assure l'intérim du président de la République en cas de décès ?",
+    "choices": ["Le président du Sénat", "Le Premier ministre", "Le président de l'Assemblée nationale", "Le doyen du Conseil constitutionnel"],
+    "answer": 0,
+    "explanation": "En cas de vacance (décès, démission, empêchement), le président du Sénat exerce provisoirement les fonctions, jusqu'à l'élection d'un nouveau président sous 20 à 35 jours."
+  },
+  {
+    "id": "NAT071",
+    "q": "Quel est le rôle du Conseil constitutionnel ?",
+    "choices": ["Vérifier que les lois sont conformes à la Constitution", "Juger les criminels", "Voter le budget", "Nommer les ministres"],
+    "answer": 0,
+    "explanation": "Il compte 9 membres nommés pour 9 ans non renouvelables. Il veille aussi à la régularité des élections nationales et des référendums."
+  },
+  {
+    "id": "NAT072",
+    "q": "Quelle condition est obligatoire pour se présenter à l'élection présidentielle ?",
+    "choices": ["Obtenir 500 parrainages d'élus", "Avoir été ministre", "Être né en France", "Avoir 40 ans révolus"],
+    "answer": 0,
+    "explanation": "Les 500 parrainages doivent émaner d'élus (maires, parlementaires, conseillers) d'au moins 30 départements ou collectivités différents, sans qu'un même département fournisse plus d'un dixième."
+  },
+  {
+    "id": "NAT073",
+    "q": "Combien y a-t-il de départements en France ?",
+    "choices": ["101", "96", "83", "110"],
+    "answer": 0,
+    "explanation": "96 départements en métropole et 5 en outre-mer (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte). Les départements ont été créés en 1790."
+  },
+  {
+    "id": "NAT074",
+    "q": "Comment est organisé le découpage administratif de la France ?",
+    "choices": ["En communes, départements et régions", "En provinces et paroisses", "En cantons et duchés", "En États fédérés"],
+    "answer": 0,
+    "explanation": "Ce sont les trois niveaux de collectivités territoriales, chacun doté d'une assemblée élue et de compétences propres. La France est un État unitaire décentralisé, pas un État fédéral."
+  },
+  {
+    "id": "NAT075",
+    "q": "Qui représente l'État dans un département ?",
+    "choices": ["Le préfet", "Le maire", "Le président du conseil départemental", "Le député"],
+    "answer": 0,
+    "explanation": "Nommé en conseil des ministres, le préfet représente l'État et le gouvernement, assure l'ordre public et contrôle la légalité des actes des collectivités."
+  },
+  {
+    "id": "NAT076",
+    "q": "Quel est le rôle du président de la République ?",
+    "choices": ["Chef de l'État, garant de la Constitution et chef des armées", "Voter les lois", "Diriger les tribunaux", "Gérer les écoles primaires"],
+    "answer": 0,
+    "explanation": "Il nomme le Premier ministre, préside le conseil des ministres, promulgue les lois, peut dissoudre l'Assemblée nationale, recourir au référendum et négocier les traités."
+  },
+  {
+    "id": "NAT077",
+    "q": "Quel est le rôle du Premier ministre ?",
+    "choices": ["Diriger l'action du gouvernement et assurer l'exécution des lois", "Promulguer les lois", "Présider le Conseil constitutionnel", "Représenter l'État dans les départements"],
+    "answer": 0,
+    "explanation": "Chef du gouvernement, il conduit la politique de la nation avec ses ministres et est responsable devant l'Assemblée nationale, qui peut le renverser par une motion de censure."
+  },
+  {
+    "id": "NAT078",
+    "q": "Quel est le rôle du Défenseur des droits ?",
+    "choices": ["Défendre les droits et libertés et lutter contre les discriminations", "Juger les crimes", "Voter les lois", "Nommer les préfets"],
+    "answer": 0,
+    "explanation": "Autorité indépendante inscrite dans la Constitution, il peut être saisi gratuitement par toute personne : litiges avec les services publics, discriminations, droits de l'enfant, déontologie de la sécurité."
+  },
+  {
+    "id": "NAT079",
+    "q": "En quelle année la citoyenneté européenne a-t-elle été créée ?",
+    "choices": ["En 1992", "En 1957", "En 1979", "En 2002"],
+    "answer": 0,
+    "explanation": "Le traité de Maastricht, signé en 1992, institue la citoyenneté européenne : elle s'ajoute à la nationalité de chaque État membre sans la remplacer."
+  },
+  {
+    "id": "NAT080",
+    "q": "Quel est le dernier État à avoir intégré l'Union européenne en 2013 ?",
+    "choices": ["La Croatie", "La Slovénie", "La Roumanie", "La Bulgarie"],
+    "answer": 0,
+    "explanation": "La Croatie est devenue le 28e État membre le 1er juillet 2013. La Roumanie et la Bulgarie étaient entrées en 2007."
+  },
+  {
+    "id": "NAT081",
+    "q": "Quelle est la devise de l'Union européenne ?",
+    "choices": ["Unie dans la diversité", "Liberté, Égalité, Fraternité", "Paix et prospérité", "Un pour tous, tous pour un"],
+    "answer": 0,
+    "explanation": "« Unie dans la diversité » est la devise de l'Union depuis 2000 : les Européens s'unissent tout en conservant leurs langues et leurs cultures."
+  },
+  {
+    "id": "NAT082",
+    "q": "Qui a composé l'hymne de l'Union européenne ?",
+    "choices": ["Ludwig van Beethoven", "Wolfgang Amadeus Mozart", "Rouget de Lisle", "Johann Sebastian Bach"],
+    "answer": 0,
+    "explanation": "L'hymne européen est l'Ode à la joie, extraite de la Neuvième Symphonie de Beethoven (1823). Il est joué sans paroles."
+  },
+  {
+    "id": "NAT083",
+    "q": "Quand est célébrée la journée de l'Europe ?",
+    "choices": ["Le 9 mai", "Le 8 mai", "Le 1er mai", "Le 9 décembre"],
+    "answer": 0,
+    "explanation": "Le 9 mai commémore la déclaration de Robert Schuman en 1950, considérée comme l'acte de naissance de la construction européenne."
+  },
+  {
+    "id": "NAT084",
+    "q": "Où est le siège de la Banque centrale européenne ?",
+    "choices": ["À Francfort, en Allemagne", "À Bruxelles, en Belgique", "À Strasbourg, en France", "À Luxembourg"],
+    "answer": 0,
+    "explanation": "La BCE, installée à Francfort, définit la politique monétaire de la zone euro et veille à la stabilité des prix."
+  },
+  {
+    "id": "NAT085",
+    "q": "Où est le siège de la Commission européenne ?",
+    "choices": ["À Bruxelles, en Belgique", "À Strasbourg, en France", "À Francfort, en Allemagne", "À Luxembourg"],
+    "answer": 0,
+    "explanation": "La Commission, installée à Bruxelles, propose les textes européens et veille à leur application. C'est l'organe exécutif de l'Union."
+  },
+  {
+    "id": "NAT086",
+    "q": "Qui siège au Parlement européen ?",
+    "choices": ["Les députés européens élus par les citoyens de l'Union", "Les chefs d'État et de gouvernement", "Les ambassadeurs des États membres", "Les commissaires européens"],
+    "answer": 0,
+    "explanation": "Les eurodéputés sont élus au suffrage universel direct tous les 5 ans. Ils votent le budget de l'Union et les textes européens avec le Conseil."
+  },
+  {
+    "id": "NAT087",
+    "q": "Combien d'États font partie de l'Union européenne au 1er janvier 2025 ?",
+    "choices": ["27", "28", "25", "30"],
+    "answer": 0,
+    "explanation": "27 États membres depuis le retrait du Royaume-Uni en 2020. La France est l'un des six pays fondateurs."
+  },
+  {
+    "id": "NAT088",
+    "q": "En quelle année le traité de Maastricht, qui marque la fondation de l'Union européenne, a-t-il été signé ?",
+    "choices": ["En 1992", "En 1957", "En 1986", "En 2007"],
+    "answer": 0,
+    "explanation": "Signé le 7 février 1992, il transforme la Communauté économique européenne en Union européenne, crée la citoyenneté européenne et prépare la monnaie unique."
+  },
+  {
+    "id": "NAT089",
+    "q": "Quel traité concerne la construction de l'Union européenne ?",
+    "choices": ["Le traité de Rome", "Le traité de Versailles", "Le traité de Vienne", "Le traité de Tordesillas"],
+    "answer": 0,
+    "explanation": "Le traité de Rome (1957) crée la Communauté économique européenne. Les grandes étapes suivantes sont Maastricht (1992) et Lisbonne (2007). Versailles (1919) mettait fin à la Première Guerre mondiale."
+  },
+  {
+    "id": "NAT090",
+    "q": "Quel État a quitté l'Union européenne en 2020 ?",
+    "choices": ["Le Royaume-Uni", "La Suisse", "La Norvège", "L'Islande"],
+    "answer": 0,
+    "explanation": "C'est le Brexit, décidé par référendum en 2016 et effectif le 31 janvier 2020. La Suisse, la Norvège et l'Islande n'ont jamais été membres."
+  },
+  {
+    "id": "NAT091",
+    "q": "Quel est l'hymne de l'Union européenne ?",
+    "choices": ["L'Ode à la joie", "La Marseillaise", "L'Hymne à l'amour", "Le Chant des partisans"],
+    "answer": 0,
+    "explanation": "Extrait de la Neuvième Symphonie de Beethoven, adopté en 1985. Il ne remplace pas les hymnes nationaux, il les complète."
+  },
+  {
+    "id": "NAT092",
+    "q": "De quoi est composé le drapeau européen ?",
+    "choices": ["De douze étoiles dorées disposées en cercle sur fond bleu", "De vingt-sept étoiles blanches", "De trois bandes bleu, blanc, rouge", "D'une croix jaune sur fond bleu"],
+    "answer": 0,
+    "explanation": "Les douze étoiles ne correspondent pas au nombre d'États membres : le chiffre douze symbolise la perfection, l'unité et la plénitude."
+  },
+  {
+    "id": "NAT093",
+    "q": "Qui élit les députés européens ?",
+    "choices": ["Les citoyens de l'Union européenne, au suffrage universel direct", "Les gouvernements nationaux", "La Commission européenne", "Les parlements nationaux"],
+    "answer": 0,
+    "explanation": "Depuis 1979, les eurodéputés sont élus directement tous les 5 ans. Un citoyen de l'Union résidant en France peut y voter, même s'il n'est pas français."
+  },
+  {
+    "id": "NAT094",
+    "q": "Où est le siège du Parlement européen ?",
+    "choices": ["À Strasbourg", "À Bruxelles", "À Luxembourg", "À Francfort"],
+    "answer": 0,
+    "explanation": "Le siège officiel est à Strasbourg, où se tiennent les sessions plénières. Des réunions se tiennent aussi à Bruxelles et le secrétariat général est à Luxembourg."
+  }
+]

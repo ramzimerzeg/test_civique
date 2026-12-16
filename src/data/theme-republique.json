@@ -1,0 +1,268 @@
+[
+  {
+    "id": "NAT001",
+    "q": "Complétez les paroles de La Marseillaise : « Allons enfants de la patrie... »",
+    "choices": ["Le jour de gloire est arrivé", "La liberté est arrivée", "Le jour de fête est arrivé", "La victoire est arrivée"],
+    "answer": 0,
+    "explanation": "Premier vers de La Marseillaise, écrite par Rouget de Lisle en 1792 : « Allons enfants de la patrie, le jour de gloire est arrivé ! »"
+  },
+  {
+    "id": "NAT002",
+    "q": "Dans le cadre d'un entretien d'embauche, que peut-on demander au candidat ?",
+    "choices": ["Des informations en lien direct avec le poste et ses compétences", "Sa religion", "Ses opinions politiques", "S'il envisage d'avoir des enfants"],
+    "answer": 0,
+    "explanation": "Le recruteur ne peut demander que des éléments servant à apprécier les compétences pour le poste. Interroger sur la religion, la santé, la vie familiale ou les opinions est une discrimination interdite."
+  },
+  {
+    "id": "NAT003",
+    "q": "Déclarer ses revenus aux services fiscaux est :",
+    "choices": ["obligatoire chaque année", "facultatif", "obligatoire seulement pour les salariés", "réservé aux personnes imposables"],
+    "answer": 0,
+    "explanation": "La déclaration annuelle est obligatoire même si l'on n'est pas imposable : elle permet de calculer l'impôt et d'ouvrir des droits (aides, bourses, allocations)."
+  },
+  {
+    "id": "NAT004",
+    "q": "En France, les impôts permettent de financer les dépenses publiques. Quelle proposition est correcte ?",
+    "choices": ["Ils financent l'école, les hôpitaux, la police, la justice et les routes", "Ils financent uniquement l'armée", "Ils servent à rémunérer les élus", "Ils financent les cultes religieux"],
+    "answer": 0,
+    "explanation": "L'impôt finance l'ensemble des services publics et la solidarité nationale. La République ne finance aucun culte depuis la loi de 1905."
+  },
+  {
+    "id": "NAT005",
+    "q": "La liberté d'association est :",
+    "choices": ["une liberté fondamentale garantie par la loi de 1901", "interdite sans autorisation du préfet", "réservée aux citoyens français", "limitée aux associations sportives"],
+    "answer": 0,
+    "explanation": "La loi du 1er juillet 1901 permet à toute personne, française ou étrangère, de créer ou de rejoindre librement une association par simple déclaration."
+  },
+  {
+    "id": "NAT006",
+    "q": "La liberté d'expression sur les réseaux sociaux en France est :",
+    "choices": ["encadrée par la loi : les mêmes limites qu'ailleurs s'appliquent", "totale et sans limite", "interdite", "réservée aux journalistes"],
+    "answer": 0,
+    "explanation": "Internet n'est pas une zone de non-droit. L'injure, la diffamation, le harcèlement, l'incitation à la haine et l'apologie du terrorisme y sont punis comme partout ailleurs."
+  },
+  {
+    "id": "NAT007",
+    "q": "Lequel de ces prénoms évoque un symbole de la République ?",
+    "choices": ["Marianne", "Joséphine", "Jeanne", "Louise"],
+    "answer": 0,
+    "explanation": "Marianne est l'allégorie de la République française. Son buste figure dans toutes les mairies et son profil sur les timbres-poste."
+  },
+  {
+    "id": "NAT008",
+    "q": "Lequel de ces symboles représente la République française ?",
+    "choices": ["Marianne", "L'aigle impérial", "La fleur de lys", "La croix de Bourgogne"],
+    "answer": 0,
+    "explanation": "La fleur de lys était le symbole de la monarchie et l'aigle celui de l'Empire. Marianne, elle, incarne la République depuis 1792."
+  },
+  {
+    "id": "NAT009",
+    "q": "Où peut-on voir la devise de la République ?",
+    "choices": ["Sur le fronton des mairies, des écoles et des bâtiments publics", "Uniquement à l'Élysée", "Sur les plaques d'immatriculation", "Uniquement dans les tribunaux"],
+    "answer": 0,
+    "explanation": "« Liberté, Égalité, Fraternité » est inscrite sur les édifices publics, ainsi que sur les pièces de monnaie et les documents officiels."
+  },
+  {
+    "id": "NAT010",
+    "q": "Lesquels sont des symboles officiels de la République française ?",
+    "choices": ["Le drapeau tricolore, La Marseillaise, la devise et le 14 juillet", "La tour Eiffel et le béret", "Le coq et la baguette de pain", "Le Louvre et Versailles"],
+    "answer": 0,
+    "explanation": "Les symboles officiels sont le drapeau bleu-blanc-rouge, l'hymne national, la devise, la fête nationale du 14 juillet et Marianne. Le coq est un emblème traditionnel, non officiel."
+  },
+  {
+    "id": "NAT011",
+    "q": "Peut-on brûler publiquement un drapeau français ?",
+    "choices": ["Non, l'outrage au drapeau dans une manifestation publique est sanctionné", "Oui, c'est la liberté d'expression", "Oui, si c'est en privé et filmé", "Oui, lors des manifestations autorisées"],
+    "answer": 0,
+    "explanation": "Détruire ou dégrader le drapeau tricolore de manière outrageante lors d'une manifestation publique est une infraction punie par le code pénal."
+  },
+  {
+    "id": "NAT012",
+    "q": "Quand la Sécurité sociale a-t-elle été établie en France ?",
+    "choices": ["En 1945", "En 1905", "En 1936", "En 1958"],
+    "answer": 0,
+    "explanation": "Créée par les ordonnances de 1945 à la Libération, sur la base du programme du Conseil national de la Résistance. Elle couvre maladie, famille, vieillesse et accidents du travail."
+  },
+  {
+    "id": "NAT013",
+    "q": "Que commémore la fête nationale ?",
+    "choices": ["La prise de la Bastille en 1789 et la Fête de la Fédération en 1790", "La victoire de 1945", "Le sacre de Napoléon", "La fin de la guerre d'Algérie"],
+    "answer": 0,
+    "explanation": "Le 14 juillet, fête nationale depuis 1880, commémore ces deux événements : la fin de l'arbitraire royal et l'unité de la nation."
+  },
+  {
+    "id": "NAT014",
+    "q": "Que porte Marianne sur la tête ?",
+    "choices": ["Un bonnet phrygien", "Une couronne", "Un casque", "Un chapeau militaire"],
+    "answer": 0,
+    "explanation": "Le bonnet phrygien était porté dans l'Antiquité romaine par les esclaves affranchis : il symbolise la liberté et a été adopté par les révolutionnaires de 1789."
+  },
+  {
+    "id": "NAT015",
+    "q": "Que signifie le mot « fraternité » dans la devise française ?",
+    "choices": ["La solidarité et le respect entre tous les membres de la société", "L'obligation d'appartenir à une même famille", "La préférence pour ses proches", "L'appartenance à une même religion"],
+    "answer": 0,
+    "explanation": "La fraternité fonde la solidarité nationale : sécurité sociale, école gratuite, aides sociales, assistance aux personnes en danger."
+  },
+  {
+    "id": "NAT016",
+    "q": "Quel symbole de la République peut-on voir sur les maillots de l'équipe de France de football ?",
+    "choices": ["Le coq", "Marianne", "La fleur de lys", "L'aigle"],
+    "answer": 0,
+    "explanation": "Le coq gaulois vient du latin gallus, qui signifie à la fois « coq » et « Gaulois ». Il est devenu l'emblème sportif de la France."
+  },
+  {
+    "id": "NAT017",
+    "q": "Quelle est la devise de la République française ?",
+    "choices": ["Liberté, Égalité, Fraternité", "Travail, Famille, Patrie", "Honneur et Patrie", "Unie dans la diversité"],
+    "answer": 0,
+    "explanation": "Inscrite à l'article 2 de la Constitution. « Travail, Famille, Patrie » était la devise du régime de Vichy ; « Unie dans la diversité » est celle de l'Union européenne."
+  },
+  {
+    "id": "NAT018",
+    "q": "Qu'est-ce que la liberté d'association ?",
+    "choices": ["Le droit de créer une association ou d'y adhérer librement", "L'obligation d'adhérer à une association de quartier", "Le droit de créer une entreprise", "Le droit de manifester"],
+    "answer": 0,
+    "explanation": "Chacun est libre de créer une association, d'y adhérer, mais aussi de ne pas y adhérer ou de la quitter à tout moment."
+  },
+  {
+    "id": "NAT019",
+    "q": "Qu'est-ce qu'une liberté ?",
+    "choices": ["Le droit de faire tout ce qui ne nuit pas à autrui, dans le respect de la loi", "Le droit de faire absolument tout", "Une autorisation délivrée par l'État", "Un privilège réservé aux citoyens"],
+    "answer": 0,
+    "explanation": "Article 4 de la Déclaration de 1789 : « La liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui. » La liberté de chacun s'arrête où commence celle des autres."
+  },
+  {
+    "id": "NAT020",
+    "q": "Selon la Constitution, la France est une République...",
+    "choices": ["indivisible, laïque, démocratique et sociale", "fédérale et décentralisée", "parlementaire et monarchique", "confessionnelle et démocratique"],
+    "answer": 0,
+    "explanation": "Article premier de la Constitution du 4 octobre 1958. Ces quatre adjectifs sont à connaître par cœur et dans l'ordre."
+  },
+  {
+    "id": "NAT021",
+    "q": "Sur quel document peut-on voir Marianne ?",
+    "choices": ["Sur les timbres-poste", "Sur le permis de conduire", "Sur les billets de banque en euros", "Sur les ordonnances médicales"],
+    "answer": 0,
+    "explanation": "Marianne figure sur les timbres-poste français, sur certaines pièces d'euro françaises et sur les documents officiels de l'État."
+  },
+  {
+    "id": "NAT022",
+    "q": "Une des valeurs de la devise républicaine est l'Égalité. Qu'est-ce que cela signifie ?",
+    "choices": ["Tous les citoyens ont les mêmes droits et devoirs, sans distinction", "Tout le monde gagne le même salaire", "Tout le monde a les mêmes opinions", "Tout le monde possède les mêmes biens"],
+    "answer": 0,
+    "explanation": "L'égalité est juridique : même loi, même justice, même accès aux services publics et aux emplois, sans distinction d'origine, de sexe ou de religion. Ce n'est pas l'uniformité des situations."
+  },
+  {
+    "id": "NAT023",
+    "q": "Une personne peut-elle changer librement de religion en France ?",
+    "choices": ["Oui, la liberté de conscience le garantit", "Non, c'est interdit", "Oui, avec l'accord de sa famille", "Oui, une seule fois dans sa vie"],
+    "answer": 0,
+    "explanation": "La liberté de conscience comprend le droit de croire, de ne plus croire, de changer de religion ou de n'en avoir aucune. Personne ne peut y contraindre ni s'y opposer."
+  },
+  {
+    "id": "NAT024",
+    "q": "Selon le principe de laïcité, que signifie la neutralité de l'État ?",
+    "choices": ["L'État ne privilégie ni ne finance aucune religion et traite tous les citoyens de la même façon", "L'État interdit les religions", "L'État impose l'athéisme", "L'État reconnaît une religion officielle"],
+    "answer": 0,
+    "explanation": "La neutralité s'impose à l'État et à ses agents, jamais aux usagers. Elle garantit l'égalité de traitement quelles que soient les convictions de chacun."
+  },
+  {
+    "id": "NAT025",
+    "q": "Que peut faire un usager du service public dans une mairie ?",
+    "choices": ["Porter un signe religieux : la neutralité s'impose aux agents, pas aux usagers", "Rien qui manifeste ses convictions", "Exiger d'être reçu par un agent de sa religion", "Refuser d'être reçu par une femme"],
+    "answer": 0,
+    "explanation": "L'usager reste libre de manifester ses convictions dans le respect de l'ordre public et du bon fonctionnement du service. Il ne peut en revanche ni récuser un agent ni troubler le service."
+  },
+  {
+    "id": "NAT026",
+    "q": "En France, il est possible pour l'État de financer :",
+    "choices": ["l'entretien des édifices religieux construits avant 1905 et propriété publique", "la construction de nouveaux lieux de culte", "le salaire des ministres du culte", "les activités religieuses des associations cultuelles"],
+    "answer": 0,
+    "explanation": "La loi de 1905 interdit de subventionner les cultes, mais les édifices antérieurs à 1905 (cathédrales, églises communales) appartiennent à l'État ou aux communes, qui doivent les entretenir."
+  },
+  {
+    "id": "NAT027",
+    "q": "En quelle année la loi de séparation des Églises et de l'État a-t-elle été votée ?",
+    "choices": ["En 1905", "En 1789", "En 1881", "En 1958"],
+    "answer": 0,
+    "explanation": "La loi du 9 décembre 1905 est le texte fondateur de la laïcité française."
+  },
+  {
+    "id": "NAT028",
+    "q": "Que dit la loi de 1905 ?",
+    "choices": ["La République assure la liberté de conscience et ne reconnaît, ne salarie ni ne subventionne aucun culte", "Toutes les religions sont interdites", "Le catholicisme est religion d'État", "Chaque commune choisit sa religion"],
+    "answer": 0,
+    "explanation": "Ses deux premiers articles posent la liberté de conscience et le libre exercice des cultes d'une part, la séparation d'avec l'État d'autre part."
+  },
+  {
+    "id": "NAT029",
+    "q": "Que garantit le principe de laïcité ?",
+    "choices": ["La liberté de conscience et l'égalité de tous les citoyens, croyants ou non", "La suppression des religions", "La supériorité d'une religion", "L'obligation de pratiquer un culte"],
+    "answer": 0,
+    "explanation": "La laïcité protège la liberté de croire ou de ne pas croire et garantit que personne ne soit privilégié ni discriminé en raison de ses convictions."
+  },
+  {
+    "id": "NAT030",
+    "q": "Quel jour célèbre-t-on officiellement la laïcité en France ?",
+    "choices": ["Le 9 décembre", "Le 14 juillet", "Le 1er mai", "Le 4 octobre"],
+    "answer": 0,
+    "explanation": "La Journée de la laïcité est fixée au 9 décembre, date anniversaire de la loi de séparation des Églises et de l'État de 1905."
+  },
+  {
+    "id": "NAT031",
+    "q": "Quel symbole religieux peut être porté dans une école publique dans le respect de la laïcité ?",
+    "choices": ["Un signe discret, comme une petite médaille sous un vêtement", "Un signe religieux bien visible", "Aucun signe, même discret", "Tous les signes, sans restriction"],
+    "answer": 0,
+    "explanation": "La loi du 15 mars 2004 interdit aux élèves les signes religieux ostensibles dans les écoles, collèges et lycées publics. Les signes discrets restent autorisés."
+  },
+  {
+    "id": "NAT032",
+    "q": "Quel terme désigne précisément la haine ou les préjugés contre les Juifs ?",
+    "choices": ["L'antisémitisme", "La xénophobie", "Le sexisme", "L'homophobie"],
+    "answer": 0,
+    "explanation": "L'antisémitisme est un délit puni par la loi. La xénophobie désigne l'hostilité envers les étrangers en général, le racisme celle fondée sur l'origine ou la couleur de peau."
+  },
+  {
+    "id": "NAT033",
+    "q": "Quel texte est considéré comme le texte fondateur de la laïcité ?",
+    "choices": ["La loi du 9 décembre 1905", "La Constitution de 1958", "La loi du 15 mars 2004", "Le Code civil de 1804"],
+    "answer": 0,
+    "explanation": "La loi de 1905 organise la séparation des Églises et de l'État. Les textes suivants (2004, 2010) en précisent l'application, mais ne la fondent pas."
+  },
+  {
+    "id": "NAT034",
+    "q": "Quelle institution française doit rester neutre en matière de religion ?",
+    "choices": ["L'ensemble des services publics, dont l'école publique", "Les entreprises privées", "Les associations", "Les familles"],
+    "answer": 0,
+    "explanation": "La neutralité s'impose à l'État, aux collectivités, aux hôpitaux, aux écoles publiques et à tous leurs agents. Elle ne s'impose pas à la sphère privée."
+  },
+  {
+    "id": "NAT035",
+    "q": "Qu'est-ce que la laïcité ?",
+    "choices": ["La séparation des religions et de l'État, garantissant la liberté de croire ou non", "L'interdiction de toute religion", "L'obligation d'être athée", "La reconnaissance d'une religion d'État"],
+    "answer": 0,
+    "explanation": "La laïcité repose sur trois piliers : la liberté de conscience, la séparation des institutions et des cultes, l'égalité de tous devant la loi."
+  },
+  {
+    "id": "NAT036",
+    "q": "À l'école, la charte de la laïcité permet de :",
+    "choices": ["rappeler à toute la communauté éducative les principes de la laïcité", "imposer une religion aux élèves", "dispenser certains élèves de cours", "sélectionner les élèves selon leur religion"],
+    "answer": 0,
+    "explanation": "Affichée dans tous les établissements publics depuis 2013, la charte de la laïcité à l'École énonce en 15 articles les droits et devoirs des élèves, des familles et des personnels."
+  },
+  {
+    "id": "NAT037",
+    "q": "Qui doit respecter et veiller à la neutralité religieuse dans les services publics ?",
+    "choices": ["Les agents publics, dans l'exercice de leurs fonctions", "Les usagers", "Les visiteurs", "Les entreprises privées"],
+    "answer": 0,
+    "explanation": "Un enseignant, un employé de mairie ou un soignant d'un hôpital public ne peut pas manifester ses convictions religieuses au travail. Les usagers, eux, restent libres."
+  },
+  {
+    "id": "NAT038",
+    "q": "Une personne déclare ne croire en aucun dieu. On peut dire :",
+    "choices": ["qu'elle est athée, et c'est un droit garanti par la liberté de conscience", "qu'elle est hors la loi", "qu'elle ne peut pas être française", "qu'elle doit choisir une religion"],
+    "answer": 0,
+    "explanation": "L'athéisme est pleinement protégé par la liberté de conscience. L'agnostique, lui, considère qu'on ne peut pas savoir si Dieu existe."
+  }
+]

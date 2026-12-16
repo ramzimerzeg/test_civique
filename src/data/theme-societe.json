@@ -1,0 +1,310 @@
+[
+  {
+    "id": "NAT215",
+    "q": "Où faut-il déclarer la naissance d'un enfant ?",
+    "choices": ["À la mairie du lieu de naissance", "À la préfecture", "Au tribunal", "Au commissariat"],
+    "answer": 0,
+    "explanation": "La déclaration se fait auprès de l'officier d'état civil de la commune où l'enfant est né. Beaucoup de maternités disposent d'une permanence d'état civil sur place."
+  },
+  {
+    "id": "NAT216",
+    "q": "Quelle action peut réaliser le locataire d'un logement sans l'autorisation du propriétaire ?",
+    "choices": ["Repeindre les murs ou changer la décoration", "Abattre une cloison", "Changer les fenêtres", "Transformer le salon en chambre supplémentaire"],
+    "answer": 0,
+    "explanation": "Le locataire peut aménager librement le logement (peinture, décoration, petits travaux d'entretien). En revanche, toute transformation du logement exige l'accord écrit du propriétaire."
+  },
+  {
+    "id": "NAT217",
+    "q": "Quel mariage est reconnu légalement ?",
+    "choices": ["Le mariage civil célébré en mairie", "Le mariage religieux", "Le mariage coutumier", "Le mariage célébré à domicile entre les familles"],
+    "answer": 0,
+    "explanation": "Seul le mariage civil a une valeur juridique en France. Une cérémonie religieuse peut avoir lieu ensuite, mais jamais avant : c'est un délit pour le ministre du culte."
+  },
+  {
+    "id": "NAT218",
+    "q": "Le stationnement sur une place réservée aux personnes handicapées :",
+    "choices": ["est interdit sans carte mobilité inclusion et puni d'une amende", "est autorisé quelques minutes", "est autorisé le dimanche", "est toléré si aucune autre place n'est libre"],
+    "answer": 0,
+    "explanation": "L'amende est de 135 €, avec mise en fourrière possible. Ces places sont indispensables à l'autonomie des personnes en situation de handicap."
+  },
+  {
+    "id": "NAT219",
+    "q": "Si une machine à laver achetée récemment est cassée, il est possible de :",
+    "choices": ["faire jouer la garantie légale pour obtenir la réparation ou le remplacement", "exiger un dédommagement en espèces immédiat", "la rapporter dans n'importe quel magasin", "porter plainte au commissariat"],
+    "answer": 0,
+    "explanation": "La garantie légale de conformité protège l'acheteur pendant 2 ans. En cas de refus du vendeur, on peut saisir un médiateur de la consommation ou une association de consommateurs."
+  },
+  {
+    "id": "NAT220",
+    "q": "Dans quel cas faut-il déclarer son enfant au service d'état civil ?",
+    "choices": ["Dans tous les cas, pour toute naissance", "Uniquement si les parents sont mariés", "Uniquement si l'enfant est né à l'hôpital", "Uniquement si les parents sont français"],
+    "answer": 0,
+    "explanation": "Toute naissance survenue en France doit être déclarée, quelles que soient la nationalité et la situation familiale des parents. C'est ce qui donne à l'enfant une existence juridique."
+  },
+  {
+    "id": "NAT221",
+    "q": "Quand faut-il déclarer son enfant au service d'état civil ?",
+    "choices": ["Dans les 5 jours qui suivent la naissance", "Dans l'année qui suit", "Dans les 3 mois", "Avant le baptême"],
+    "answer": 0,
+    "explanation": "Le délai est de 5 jours ouvrables après l'accouchement (8 jours en outre-mer). Passé ce délai, une procédure judiciaire est nécessaire."
+  },
+  {
+    "id": "NAT222",
+    "q": "Quel numéro d'urgence permet d'appeler la police ?",
+    "choices": ["Le 17", "Le 15", "Le 18", "Le 119"],
+    "answer": 0,
+    "explanation": "À retenir : 17 police et gendarmerie, 15 SAMU, 18 pompiers, 112 numéro d'urgence européen, 114 pour alerter par SMS (personnes sourdes ou malentendantes)."
+  },
+  {
+    "id": "NAT223",
+    "q": "Quel numéro d'urgence permet d'appeler le SAMU ?",
+    "choices": ["Le 15", "Le 17", "Le 18", "Le 115"],
+    "answer": 0,
+    "explanation": "Le 15 est le numéro des urgences médicales. Le 115 est le numéro d'urgence sociale pour les personnes sans abri, le 119 celui de l'enfance en danger."
+  },
+  {
+    "id": "NAT224",
+    "q": "Auprès de quelle institution les parents peuvent-ils inscrire leurs enfants à l'école publique ?",
+    "choices": ["À la mairie", "À la préfecture", "Au rectorat", "Au conseil départemental"],
+    "answer": 0,
+    "explanation": "La mairie procède à l'inscription et attribue l'école du secteur. L'admission est ensuite finalisée auprès du directeur de l'école. L'école accueille tous les enfants, quelle que soit la situation administrative des parents."
+  },
+  {
+    "id": "NAT225",
+    "q": "En cas de divorce, qui exerce l'autorité parentale ?",
+    "choices": ["Les deux parents, conjointement", "Le père seul", "La mère seule", "Le parent qui a la garde"],
+    "answer": 0,
+    "explanation": "La séparation des parents est sans effet sur l'autorité parentale : les deux la conservent et doivent décider ensemble des choix importants (santé, école, religion, voyages)."
+  },
+  {
+    "id": "NAT226",
+    "q": "Quelle aide permet aux personnes qui ont des difficultés financières d'avoir un avocat ?",
+    "choices": ["L'aide juridictionnelle", "L'aide personnalisée au logement", "Le revenu de solidarité active", "La prime d'activité"],
+    "answer": 0,
+    "explanation": "Selon les ressources, l'État prend en charge tout ou partie des frais d'avocat et de procédure. La demande se fait auprès du tribunal ou en ligne."
+  },
+  {
+    "id": "NAT227",
+    "q": "Qui peut demander le divorce de personnes mariées ?",
+    "choices": ["L'un ou l'autre des époux, ou les deux ensemble", "Le mari uniquement", "Les parents des époux", "Le maire"],
+    "answer": 0,
+    "explanation": "Les deux époux ont exactement les mêmes droits. Le divorce peut être par consentement mutuel, pour acceptation du principe de la rupture, pour altération définitive du lien conjugal, ou pour faute."
+  },
+  {
+    "id": "NAT228",
+    "q": "Auprès de quel organisme faut-il demander le remboursement des frais de santé ?",
+    "choices": ["La Caisse primaire d'assurance maladie (CPAM)", "La Caisse d'allocations familiales", "France Travail", "Le centre des impôts"],
+    "answer": 0,
+    "explanation": "La CPAM gère l'assurance maladie. La carte Vitale déclenche le remboursement automatique. La mutuelle complète ensuite la part non remboursée."
+  },
+  {
+    "id": "NAT229",
+    "q": "La contraception :",
+    "choices": ["est libre, accessible et prise en charge, y compris gratuitement jusqu'à 25 ans", "est interdite", "nécessite l'accord du conjoint", "est réservée aux femmes mariées"],
+    "answer": 0,
+    "explanation": "Légalisée par la loi Neuwirth de 1967, la contraception relève du libre choix de chacun. Elle est gratuite pour les femmes jusqu'à 25 ans inclus, et anonyme pour les mineures."
+  },
+  {
+    "id": "NAT230",
+    "q": "Qu'est-ce que le principe de confidentialité dans le domaine de la santé ?",
+    "choices": ["Le secret médical : le soignant ne peut pas divulguer les informations concernant le patient", "Le droit de cacher sa maladie à son médecin", "L'interdiction de consulter son dossier médical", "L'obligation de payer en espèces"],
+    "answer": 0,
+    "explanation": "Le secret médical protège la vie privée du patient. Il s'impose à tous les professionnels de santé, y compris vis-à-vis de la famille et de l'employeur. Sa violation est un délit."
+  },
+  {
+    "id": "NAT231",
+    "q": "À quoi sert la carte Vitale ?",
+    "choices": ["À attester de ses droits à l'assurance maladie et à permettre le remboursement des soins", "À payer ses médicaments", "À voyager en Europe", "À prouver son identité"],
+    "answer": 0,
+    "explanation": "Elle contient les informations administratives nécessaires au remboursement, transmises automatiquement à la CPAM. Ce n'est ni un moyen de paiement ni une pièce d'identité."
+  },
+  {
+    "id": "NAT232",
+    "q": "À quoi sert une mutuelle santé ?",
+    "choices": ["À compléter les remboursements de la Sécurité sociale", "À remplacer la Sécurité sociale", "À payer les impôts", "À assurer son logement"],
+    "answer": 0,
+    "explanation": "La Sécurité sociale ne rembourse pas la totalité des frais. La complémentaire santé prend en charge le reste. Les salariés bénéficient d'une mutuelle d'entreprise obligatoire."
+  },
+  {
+    "id": "NAT233",
+    "q": "Qu'est-ce que le tiers payant ?",
+    "choices": ["Le dispositif qui évite d'avancer les frais de santé", "Une aide au logement", "Une taxe sur les soins", "Un impôt payé par l'employeur"],
+    "answer": 0,
+    "explanation": "Avec le tiers payant, l'assurance maladie règle directement le professionnel de santé ou la pharmacie. Le patient ne paie que la part éventuellement restante."
+  },
+  {
+    "id": "NAT234",
+    "q": "L'inscription à l'Assurance maladie est :",
+    "choices": ["obligatoire pour toute personne résidant en France de façon stable et régulière", "facultative", "réservée aux salariés", "réservée aux Français"],
+    "answer": 0,
+    "explanation": "La protection universelle maladie couvre toute personne qui travaille ou réside en France de manière stable et régulière, quelle que soit sa nationalité."
+  },
+  {
+    "id": "NAT235",
+    "q": "L'avortement est-il possible en France ?",
+    "choices": ["Oui, l'IVG est légale et la liberté d'y recourir est inscrite dans la Constitution", "Non, c'est interdit", "Oui, avec l'accord du conjoint", "Oui, uniquement pour raisons médicales"],
+    "answer": 0,
+    "explanation": "Légalisée par la loi Veil de 1975, l'IVG est possible jusqu'à la fin de la 14e semaine de grossesse. La liberté d'y recourir a été inscrite dans la Constitution en mars 2024."
+  },
+  {
+    "id": "NAT236",
+    "q": "Travailler sans être déclaré est :",
+    "choices": ["illégal, et sanctionné pour l'employeur comme pour le salarié", "toléré pour les petits montants", "légal entre particuliers", "autorisé pendant les vacances"],
+    "answer": 0,
+    "explanation": "Le travail dissimulé prive le salarié de toute protection : ni assurance maladie, ni chômage, ni retraite, ni couverture en cas d'accident du travail."
+  },
+  {
+    "id": "NAT237",
+    "q": "Qu'est-ce que le SMIC ?",
+    "choices": ["Le salaire minimum légal en dessous duquel un employeur ne peut pas payer", "Une aide sociale", "Un impôt sur le salaire", "Une prime annuelle"],
+    "answer": 0,
+    "explanation": "Le salaire minimum interprofessionnel de croissance est fixé par l'État et revalorisé au moins une fois par an. Aucun salarié majeur ne peut être payé en dessous."
+  },
+  {
+    "id": "NAT238",
+    "q": "Quelle est la première démarche à réaliser pour chercher un emploi ?",
+    "choices": ["S'inscrire à France Travail", "S'inscrire à la CAF", "S'inscrire à la mairie", "S'inscrire à la préfecture"],
+    "answer": 0,
+    "explanation": "France Travail (ancien Pôle emploi depuis 2024) inscrit les demandeurs d'emploi, propose des offres et des formations, et ouvre le droit à l'allocation chômage."
+  },
+  {
+    "id": "NAT239",
+    "q": "Quelle est la durée légale du temps de travail par semaine ?",
+    "choices": ["35 heures", "39 heures", "40 heures", "42 heures"],
+    "answer": 0,
+    "explanation": "Les 35 heures constituent la durée légale de référence, au-delà de laquelle se déclenchent les heures supplémentaires majorées. Des accords peuvent aménager cette durée."
+  },
+  {
+    "id": "NAT240",
+    "q": "Qui peut demander un congé parental d'éducation ?",
+    "choices": ["Le père comme la mère, sous condition d'ancienneté", "La mère uniquement", "Le père uniquement", "Uniquement les parents mariés"],
+    "answer": 0,
+    "explanation": "Tout salarié justifiant d'au moins un an d'ancienneté à la naissance de l'enfant peut en bénéficier, quel que soit son sexe. L'employeur ne peut pas le refuser."
+  },
+  {
+    "id": "NAT241",
+    "q": "Une personne étrangère, en situation régulière, peut créer son entreprise :",
+    "choices": ["oui, sous réserve que son titre de séjour l'autorise à exercer cette activité", "non, jamais", "uniquement après dix ans de résidence", "uniquement si elle est mariée à un Français"],
+    "answer": 0,
+    "explanation": "La liberté d'entreprendre s'applique aux étrangers en situation régulière. Certains titres de séjour ouvrent directement ce droit ; d'autres nécessitent un changement de statut."
+  },
+  {
+    "id": "NAT242",
+    "q": "Une femme peut-elle créer son entreprise ?",
+    "choices": ["Oui, librement, sans autorisation de son mari", "Non", "Oui, avec l'accord de son mari", "Oui, uniquement si elle est célibataire"],
+    "answer": 0,
+    "explanation": "Les femmes disposent des mêmes droits que les hommes. Depuis 1965, une femme mariée peut travailler, ouvrir un compte bancaire et gérer ses biens sans l'autorisation de son époux."
+  },
+  {
+    "id": "NAT243",
+    "q": "Quels sont les textes qui définissent les règles au travail ?",
+    "choices": ["Le code du travail, la convention collective, le contrat et le règlement intérieur", "Le code civil uniquement", "Les usages de l'entreprise seuls", "Les consignes orales de l'employeur"],
+    "answer": 0,
+    "explanation": "Le code du travail fixe le socle légal. La convention collective de branche, les accords d'entreprise, le contrat de travail et le règlement intérieur le complètent, sans pouvoir être moins favorables."
+  },
+  {
+    "id": "NAT244",
+    "q": "Quelles sont les affaires traitées par le conseil de prud'hommes ?",
+    "choices": ["Les litiges individuels entre un salarié et son employeur", "Les infractions pénales", "Les litiges entre voisins", "Les divorces"],
+    "answer": 0,
+    "explanation": "Composé à parité de représentants des salariés et des employeurs, il traite les licenciements, les salaires impayés, le harcèlement et l'exécution du contrat de travail."
+  },
+  {
+    "id": "NAT245",
+    "q": "Qui a le droit de se syndiquer ?",
+    "choices": ["Tout salarié, quels que soient sa nationalité et son emploi", "Uniquement les salariés français", "Uniquement les fonctionnaires", "Uniquement les salariés en CDI"],
+    "answer": 0,
+    "explanation": "La liberté syndicale est un droit constitutionnel. Nul ne peut être sanctionné, licencié ou discriminé en raison de son appartenance ou de son activité syndicale."
+  },
+  {
+    "id": "NAT246",
+    "q": "Est-il possible de licencier une femme enceinte ou en congé maternité, en raison de sa grossesse ?",
+    "choices": ["Non, c'est interdit et le licenciement serait nul", "Oui, si l'entreprise est en difficulté", "Oui, avec un préavis", "Oui, dans les petites entreprises"],
+    "answer": 0,
+    "explanation": "La salariée bénéficie d'une protection : pendant le congé maternité, le licenciement est impossible ; avant et après, il n'est possible que pour faute grave sans lien avec la grossesse."
+  },
+  {
+    "id": "NAT247",
+    "q": "L'instruction des enfants est obligatoire de :",
+    "choices": ["3 à 16 ans", "6 à 14 ans", "5 à 18 ans", "7 à 15 ans"],
+    "answer": 0,
+    "explanation": "L'obligation d'instruction a été abaissée de 6 à 3 ans en 2019. De 16 à 18 ans s'y ajoute une obligation de formation : études, apprentissage ou dispositif d'insertion."
+  },
+  {
+    "id": "NAT248",
+    "q": "Des parents ne respectent pas l'obligation d'instruction pour leurs enfants. Quelle sanction maximale risquent-ils ?",
+    "choices": ["6 mois d'emprisonnement et 7 500 € d'amende", "Un simple avertissement", "Une amende de 100 €", "Aucune sanction"],
+    "answer": 0,
+    "explanation": "Le fait de ne pas inscrire son enfant dans un établissement d'enseignement, sans lui donner d'instruction, est un délit. L'absentéisme scolaire fait d'abord l'objet d'un accompagnement des familles."
+  },
+  {
+    "id": "NAT249",
+    "q": "Quelle est la définition de l'autorité parentale ?",
+    "choices": ["L'ensemble des droits et devoirs des parents pour protéger, éduquer et entretenir l'enfant", "Le droit des parents de décider de tout jusqu'à 25 ans", "Le pouvoir de punir physiquement l'enfant", "Le droit de faire travailler son enfant"],
+    "answer": 0,
+    "explanation": "Elle appartient aux deux parents jusqu'à la majorité de l'enfant et s'exerce dans son intérêt : santé, sécurité, moralité, éducation, respect de sa personne."
+  },
+  {
+    "id": "NAT250",
+    "q": "Quel motif d'absence est accepté par l'école ?",
+    "choices": ["La maladie de l'enfant", "Le départ en vacances hors des congés scolaires", "Le refus d'un cours par les parents", "L'aide aux travaux domestiques"],
+    "answer": 0,
+    "explanation": "Les motifs légitimes sont limités : maladie de l'enfant, maladie contagieuse dans la famille, réunion solennelle de famille, empêchement lié aux transports, absence temporaire des parents en cas de déplacement."
+  },
+  {
+    "id": "NAT251",
+    "q": "Jusqu'à quel âge l'école est-elle obligatoire ?",
+    "choices": ["Jusqu'à 16 ans", "Jusqu'à 14 ans", "Jusqu'à 18 ans", "Jusqu'à 15 ans"],
+    "answer": 0,
+    "explanation": "L'instruction est obligatoire jusqu'à 16 ans. Une obligation de formation prend ensuite le relais jusqu'à 18 ans pour les jeunes qui ne sont ni en études ni en emploi."
+  },
+  {
+    "id": "NAT252",
+    "q": "À quel âge commence l'instruction obligatoire des enfants ?",
+    "choices": ["À 3 ans", "À 6 ans", "À 5 ans", "À 2 ans"],
+    "answer": 0,
+    "explanation": "Depuis la rentrée 2019, l'instruction est obligatoire dès 3 ans, âge d'entrée à l'école maternelle. Elle était auparavant obligatoire à partir de 6 ans."
+  },
+  {
+    "id": "NAT253",
+    "q": "Comment s'appellent les établissements scolaires que les élèves intègrent après l'école élémentaire ?",
+    "choices": ["Les collèges", "Les lycées", "Les universités", "Les écoles maternelles"],
+    "answer": 0,
+    "explanation": "Le parcours est : maternelle, école élémentaire, collège (4 ans, jusqu'au brevet), lycée (3 ans, jusqu'au baccalauréat), puis enseignement supérieur."
+  },
+  {
+    "id": "NAT254",
+    "q": "En tant que parent d'élève, il est possible de :",
+    "choices": ["se porter candidat comme représentant des parents d'élèves", "choisir les enseignants de son enfant", "modifier les programmes scolaires", "dispenser son enfant de certains cours"],
+    "answer": 0,
+    "explanation": "Les représentants des parents sont élus chaque année et siègent au conseil d'école ou au conseil d'administration. Les parents sont des membres à part entière de la communauté éducative."
+  },
+  {
+    "id": "NAT255",
+    "q": "Quelle instruction est prévue pour les enfants qui ne parlent pas français ?",
+    "choices": ["Un accompagnement spécifique en français, tout en étant scolarisés dans une classe ordinaire", "Aucune scolarisation avant l'apprentissage du français", "Un enseignement dans leur langue maternelle uniquement", "Un report de la scolarité d'un an"],
+    "answer": 0,
+    "explanation": "Les élèves allophones nouvellement arrivés sont inscrits dans une classe de leur âge et bénéficient d'heures de français en unité pédagogique spécifique (UPE2A)."
+  },
+  {
+    "id": "NAT256",
+    "q": "S'agissant de l'accueil des enfants en situation de handicap à l'école, laquelle des propositions est vraie ?",
+    "choices": ["Tout enfant en situation de handicap a le droit d'être scolarisé, en priorité en milieu ordinaire", "Ils doivent être scolarisés dans des établissements spécialisés", "Ils ne sont pas soumis à l'obligation d'instruction", "L'école peut refuser de les inscrire"],
+    "answer": 0,
+    "explanation": "La loi du 11 février 2005 pose le principe de l'école inclusive. Un projet personnalisé de scolarisation et, si besoin, un accompagnant (AESH) sont mis en place."
+  },
+  {
+    "id": "NAT257",
+    "q": "Depuis le 1er juillet 2021, quelle est la durée du congé paternité ?",
+    "choices": ["25 jours calendaires, portés à 28 jours avec le congé de naissance", "11 jours", "3 jours", "6 semaines"],
+    "answer": 0,
+    "explanation": "Le congé de paternité et d'accueil de l'enfant est passé de 11 à 25 jours calendaires (32 en cas de naissances multiples). Les 7 premiers jours sont obligatoires."
+  },
+  {
+    "id": "NAT258",
+    "q": "Est-ce possible de punir physiquement ses enfants ?",
+    "choices": ["Non, la loi interdit toute violence physique ou psychologique sur les enfants", "Oui, si c'est pour les éduquer", "Oui, si la punition est légère", "Oui, jusqu'à l'âge de 10 ans"],
+    "answer": 0,
+    "explanation": "La loi du 10 juillet 2019 a inscrit dans le code civil que l'autorité parentale s'exerce sans violences physiques ni psychologiques. Ce texte est lu lors des célébrations de mariage."
+  }
+]

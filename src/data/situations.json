@@ -1,0 +1,158 @@
+[
+  {
+    "id": "SIT01",
+    "scenario": "Vous venez d'être embauché. Lors de votre arrivée, une collègue vous tend la main pour vous saluer. Un autre collègue vous glisse que, par conviction, il ne serre jamais la main des femmes.",
+    "q": "Quelle est l'attitude conforme aux valeurs de la République ?",
+    "choices": [
+      "Serrer la main de sa collègue : refuser de saluer une personne en raison de son sexe est une discrimination",
+      "Refuser également, par solidarité avec le collègue",
+      "Demander à la collègue de ne plus tendre la main",
+      "Saluer uniquement les hommes de l'équipe"
+    ],
+    "answer": 0,
+    "explanation": "L'égalité entre les femmes et les hommes est un principe fondamental. Traiter différemment une personne à cause de son sexe, même par conviction personnelle, est contraire à ce principe et peut constituer une discrimination au travail."
+  },
+  {
+    "id": "SIT02",
+    "scenario": "Votre fille de 14 ans doit participer à un voyage scolaire de trois jours, mixte, organisé par son collège public. Votre entourage vous conseille de refuser parce que des garçons y participent.",
+    "q": "Que devez-vous faire ?",
+    "choices": [
+      "L'autoriser à partir : les sorties scolaires font partie des enseignements obligatoires",
+      "Refuser, c'est le droit des parents",
+      "Demander un voyage séparé pour les filles",
+      "L'autoriser seulement si une femme de la famille l'accompagne"
+    ],
+    "answer": 0,
+    "explanation": "Les voyages et sorties scolaires organisés pendant le temps scolaire sont des activités d'enseignement obligatoires. La mixité est la règle à l'école publique depuis 1975. Un refus fondé sur ce motif n'est pas recevable."
+  },
+  {
+    "id": "SIT03",
+    "scenario": "Votre voisin organise régulièrement des fêtes très bruyantes qui durent jusqu'à trois heures du matin. Vous ne parvenez plus à dormir et vos enfants sont fatigués à l'école.",
+    "q": "Quelle est la bonne démarche ?",
+    "choices": [
+      "Lui parler calmement d'abord, puis, si rien ne change, saisir la mairie, la police ou engager une médiation",
+      "Couper l'électricité de son appartement",
+      "Faire du bruit à votre tour pour qu'il comprenne",
+      "Ne rien faire, c'est son droit"
+    ],
+    "answer": 0,
+    "explanation": "Le dialogue est toujours la première étape. En cas d'échec, les bruits de voisinage sont une infraction : on peut appeler le 17, saisir le maire, faire appel à un conciliateur de justice ou envoyer une lettre recommandée. Se faire justice soi-même est interdit."
+  },
+  {
+    "id": "SIT04",
+    "scenario": "Vous cherchez un logement. Un propriétaire vous dit au téléphone que l'appartement est libre, puis, après vous avoir rencontré, vous annonce qu'il ne loue pas « à des gens comme vous » en raison de votre origine.",
+    "q": "Que pouvez-vous faire ?",
+    "choices": [
+      "Signaler la discrimination : saisir le Défenseur des droits ou porter plainte",
+      "Rien : le propriétaire choisit librement",
+      "Proposer un loyer plus élevé",
+      "Changer de nom sur le dossier"
+    ],
+    "answer": 0,
+    "explanation": "Le refus de louer fondé sur l'origine est un délit de discrimination. Le Défenseur des droits peut être saisi gratuitement, et une plainte peut être déposée. Le propriétaire peut exiger des garanties financières, mais les mêmes pour tous les candidats."
+  },
+  {
+    "id": "SIT05",
+    "scenario": "À la cantine de l'école publique, votre enfant ne mange pas certains plats pour des raisons religieuses. Vous souhaitez que l'école adapte systématiquement les menus.",
+    "q": "Quelle est la règle en France ?",
+    "choices": [
+      "La cantine n'est pas obligée d'offrir des menus confessionnels ; des solutions pratiques (plat de substitution, menu végétarien) relèvent du choix de la collectivité",
+      "L'école doit obligatoirement proposer un menu conforme à chaque religion",
+      "L'enfant doit manger tous les plats sans exception",
+      "L'enfant doit être retiré de la cantine"
+    ],
+    "answer": 0,
+    "explanation": "La laïcité n'impose pas aux collectivités de servir des repas confessionnels, mais ne l'interdit pas non plus : c'est une décision locale. En pratique, beaucoup de communes proposent un plat de substitution ou un menu sans viande. On peut aussi fournir un repas selon les règles de l'établissement."
+  },
+  {
+    "id": "SIT06",
+    "scenario": "Un employeur vous propose un travail bien payé, mais sans contrat ni déclaration : il vous paiera en espèces, « sans rien dire à personne ».",
+    "q": "Quelle est la bonne réaction ?",
+    "choices": [
+      "Refuser : le travail dissimulé est illégal et vous prive de tous vos droits sociaux",
+      "Accepter, c'est plus avantageux financièrement",
+      "Accepter quelques mois seulement",
+      "Accepter et le déclarer vous-même aux impôts"
+    ],
+    "answer": 0,
+    "explanation": "Le travail non déclaré est un délit pour l'employeur comme pour le salarié. Il vous prive d'assurance maladie, de droits au chômage, de retraite et de protection en cas d'accident du travail. En cas de litige, vous n'avez presque aucun recours."
+  },
+  {
+    "id": "SIT07",
+    "scenario": "Une amie vous confie que son mari la frappe régulièrement. Elle a peur et ne sait pas quoi faire. Elle vous demande de garder le secret.",
+    "q": "Comment devez-vous réagir ?",
+    "choices": [
+      "L'encourager à se protéger et l'orienter vers le 3919, la police ou une association ; appeler le 17 en cas de danger immédiat",
+      "Respecter le secret et ne rien faire",
+      "Aller parler directement au mari",
+      "Lui conseiller d'être plus patiente"
+    ],
+    "answer": 0,
+    "explanation": "Les violences conjugales sont un délit, jamais une affaire privée. Le 3919 est le numéro d'écoute national, anonyme et gratuit. En cas de danger immédiat, il faut appeler le 17 ou le 112. Ne pas signaler des violences dont on a connaissance peut engager sa responsabilité."
+  },
+  {
+    "id": "SIT08",
+    "scenario": "Au travail, un collègue tient régulièrement des propos racistes sur un autre membre de l'équipe. Certains rient, personne ne dit rien.",
+    "q": "Quelle est l'attitude attendue d'un citoyen ?",
+    "choices": [
+      "Ne pas laisser faire : exprimer son désaccord et, si nécessaire, alerter la hiérarchie ou les représentants du personnel",
+      "Rire aussi pour ne pas s'isoler",
+      "Ignorer, ce ne sont que des mots",
+      "Répondre par d'autres insultes"
+    ],
+    "answer": 0,
+    "explanation": "Les propos racistes sont un délit, y compris au travail. L'employeur a une obligation de protection de ses salariés. On peut alerter la hiérarchie, les représentants du personnel, la médecine du travail, ou saisir le Défenseur des droits."
+  },
+  {
+    "id": "SIT09",
+    "scenario": "Vous accompagnez un proche à l'hôpital public. Il refuse d'être examiné par un médecin parce que c'est une femme, et exige un praticien homme.",
+    "q": "Que dit la règle dans le service public hospitalier ?",
+    "choices": [
+      "On ne peut pas récuser un soignant en raison de son sexe : le patient doit accepter le professionnel de garde",
+      "Le patient choisit toujours le sexe de son médecin",
+      "L'hôpital doit appeler un médecin homme",
+      "Le patient doit changer d'hôpital"
+    ],
+    "answer": 0,
+    "explanation": "L'égalité et la neutralité du service public interdisent de récuser un agent en raison de son sexe, de son origine ou de sa religion. Le patient garde le droit de refuser un soin, mais pas de choisir le soignant sur ces critères."
+  },
+  {
+    "id": "SIT10",
+    "scenario": "Votre fille de 17 ans vous annonce qu'elle veut poursuivre des études supérieures et travailler. Une partie de votre famille souhaite plutôt la marier rapidement à un cousin qu'elle ne connaît pas.",
+    "q": "Que dit la loi française ?",
+    "choices": [
+      "Le mariage exige le consentement libre des deux époux ; contraindre au mariage est un délit, et votre fille est libre de ses études",
+      "Les parents décident du mariage de leurs enfants",
+      "Le mariage est possible si la famille est d'accord",
+      "Elle doit se marier mais peut étudier ensuite"
+    ],
+    "answer": 0,
+    "explanation": "Le mariage forcé est un délit puni de prison. Le consentement libre et éclairé des deux époux majeurs est une condition de validité du mariage. Chacun est libre de choisir ses études, son travail et son conjoint. En cas de menace, on peut alerter le 119, la police ou une association."
+  },
+  {
+    "id": "SIT11",
+    "scenario": "Vous êtes convoqué comme juré d'assises. Cela tombe pendant une période chargée au travail et vous n'avez pas envie d'y aller.",
+    "q": "Pouvez-vous refuser ?",
+    "choices": [
+      "Non : être juré est un devoir civique ; on ne peut s'y soustraire sans motif légitime, sous peine d'amende",
+      "Oui, il suffit de ne pas se présenter",
+      "Oui, le travail est une excuse suffisante",
+      "Oui, si l'on ne connaît pas le droit"
+    ],
+    "answer": 0,
+    "explanation": "Les jurés sont tirés au sort sur les listes électorales. Participer à la justice de son pays est un devoir civique. L'absence sans motif légitime est passible d'une amende. L'employeur ne peut pas s'y opposer et le juré est indemnisé."
+  },
+  {
+    "id": "SIT12",
+    "scenario": "Dans la rue, vous voyez une personne s'effondrer devant vous. Plusieurs passants continuent leur chemin sans s'arrêter.",
+    "q": "Quelle est votre obligation ?",
+    "choices": [
+      "Alerter les secours (15, 18 ou 112) et porter assistance dans la limite de vos moyens",
+      "Continuer votre route comme les autres",
+      "Attendre l'arrivée spontanée de la police",
+      "Filmer la scène pour témoigner plus tard"
+    ],
+    "answer": 0,
+    "explanation": "La non-assistance à personne en danger est un délit puni de 5 ans d'emprisonnement et 75 000 € d'amende. On n'est pas tenu de prendre des risques pour soi-même, mais on doit au minimum donner l'alerte."
+  }
+]
